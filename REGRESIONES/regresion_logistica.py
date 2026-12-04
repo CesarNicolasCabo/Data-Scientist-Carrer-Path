@@ -12,7 +12,7 @@ from sklearn.metrics import confusion_matrix
 
 # DATASET
 
-df = pd.read_csv(r'C:/Users/cesar/Documents/machine_learning/Datasets/Social_Network_Ads.csv')
+df = pd.read_csv(r'path_to_file.csv')
 
 X = df.iloc[:,1:4]
 y = df.iloc[:,-1]
