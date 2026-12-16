@@ -1,0 +1,121 @@
+session_id,student_name,study_track,age,hours_studied,score,notes
+101,  Ana Gómez ,Data Engineering,#28,2.5,85,Completed SQL lab
+102,Luis Pérez™️,machine learning,12,1.5,92,  Extra practice  
+103,Sofía Ruiz,Data Science,31,30,110,Outlier hours and score
+103,Sofía Ruiz,Data Science,31,4.0,88,Duplicate session_id
+104,#NaN,Data Engineering,-5,3.0,75,Negative age
+105,Martín Díaz,  DATA   ENGINEERING  ,24,abc,78.5,Invalid hours
+106,Camila Torres,Machine Learning,145,5.0,95,Age above 100
+107,  ,Data Science,29,6.0,-10,Negative score
+108,Lucía Morales,Data Engineering,27,2.0,80,Clean row #1
+108,Lucía Morales,Data Engineering,27,2.0,80,Exact duplicate row
+109,Facundo Fernández,Data Engineering,35,2.3,61.3,Reviewed SQL joins and window functions
+110,Paula Pereyra,Machine Learning,23,4.9,56.4,Reviewed SQL joins and window functions
+111,Lucas Pérez,Machine Learning,19,4.7,87.2,Read documentation and took notes
+112,Emilia Pérez,Data Science,55,2.6,94.1,Practiced pandas data cleaning
+113,Ignacio Álvarez,Data Science,35,1.7,98.1,Built regression baseline
+114,Camila Gómez,Data Science,24,3.2,70.5,Studied feature engineering
+115,Rocío Rodríguez,Machine Learning,47,4.5,98.8,Reviewed statistics concepts
+116,Santiago Acosta,Data Science,41,4.8,86.7,Completed Python exercises
+117,Paula Pérez,Data Science,23,6.9,94.0,Reviewed statistics concepts
+118,Joaquín Ruiz,Machine Learning,41,1.7,71.0,Studied feature engineering
+119,Ignacio Herrera,Machine Learning,22,5.1,62.7,Worked on ETL pipeline module
+120,Lucía Ruiz,Data Science,35,7.9,83.8,Read documentation and took notes
+121,Martina Herrera,Data Science,21,2.2,56.4,Built regression baseline
+122,Benjamín García,Data Engineering,31,7.3,80.5,Built regression baseline
+123,Lucas Suárez,Data Science,43,7.1,83.9,Practiced pandas data cleaning
+124,Joaquín López,Data Engineering,53,4.5,88.6,Reviewed statistics concepts
+125,Sebastián Benítez,Data Science,41,2.1,99.9,Read documentation and took notes
+126,Victoria Gómez,Data Engineering,25,1.6,62.2,Reviewed statistics concepts
+127,Delfina Gómez,Data Science,42,5.0,76.1,Studied feature engineering
+128,Julieta González,Machine Learning,25,5.6,79.2,Studied feature engineering
+129,Gonzalo Suárez,Data Science,25,2.7,62.1,Completed Python exercises
+130,Florencia Pereyra,Data Science,50,6.2,77.8,Reviewed SQL joins and window functions
+131,Milagros Suárez,Data Science,50,5.1,61.9,Practiced pandas data cleaning
+132,Julieta Flores,Data Engineering,38,4.2,60.0,Built regression baseline
+133,Sebastián Sánchez,Data Engineering,21,2.3,80.5,Reviewed SQL joins and window functions
+134,Santiago Pereyra,Data Science,22,7.8,79.0,Practiced pandas data cleaning
+135,Nicolás Herrera,Data Science,53,1.7,78.7,Refactored data transformation script
+136,Emilia Martínez,Machine Learning,30,5.8,73.0,Built regression baseline
+137,Agustín Flores,Data Science,25,2.4,57.9,Completed Python exercises
+138,Lautaro Acosta,Data Engineering,55,2.2,58.2,Completed Python exercises
+139,Martina Gómez,Data Engineering,39,1.0,65.7,Completed weekly quiz
+140,Lucas Acosta,Data Engineering,54,4.8,65.9,Completed weekly quiz
+141,Rocío Álvarez,Data Engineering,24,1.2,74.4,Reviewed statistics concepts
+142,Emilia Ruiz,Machine Learning,21,5.6,99.3,Reviewed SQL joins and window functions
+143,Valentina Torres,Machine Learning,39,6.5,59.9,Worked on ETL pipeline module
+144,Lucas Acosta,Data Science,26,3.7,67.5,Worked on ETL pipeline module
+145,Milagros Gómez,Data Science,53,1.2,84.3,Read documentation and took notes
+146,Ramiro González,Data Engineering,33,1.7,76.9,Worked on ETL pipeline module
+147,Milagros Torres,Data Engineering,28,3.3,99.3,Studied feature engineering
+148,Abril Ruiz,Data Science,45,5.7,87.9,Read documentation and took notes
+149,Paula Aguirre,Data Science,27,1.9,64.8,Completed Python exercises
+150,Lautaro Pereyra,Machine Learning,21,6.1,57.6,Refactored data transformation script
+151,Victoria Flores,Machine Learning,28,0.9,77.9,Practiced pandas data cleaning
+152,Santiago Medina,Data Engineering,33,3.5,97.4,Refactored data transformation script
+153,Martina Benítez,Machine Learning,20,5.1,73.9,Refactored data transformation script
+154,Lautaro Flores,Data Science,34,2.0,87.2,Worked on ETL pipeline module
+155,Joaquín Torres,Data Engineering,37,3.9,96.8,Reviewed SQL joins and window functions
+156,Mateo Ruiz,Machine Learning,54,8.0,58.3,Worked on ETL pipeline module
+157,Franco García,Data Engineering,40,7.1,94.6,Built regression baseline
+158,Sofía Díaz,Data Science,52,5.8,82.5,Read documentation and took notes
+159,Mateo Herrera,Machine Learning,37,7.5,59.7,Practiced pandas data cleaning
+160,Joaquín Fernández,Data Engineering,53,1.7,67.7,Worked on ETL pipeline module
+161,Ignacio Romero,Data Engineering,34,4.3,66.3,Completed Python exercises
+162,Santiago Suárez,Data Science,35,0.8,70.0,Practiced pandas data cleaning
+163,Facundo García,Data Engineering,46,4.6,74.2,Completed Python exercises
+164,Camila Gómez,Machine Learning,27,4.6,92.6,Refactored data transformation script
+165,Julieta López,Data Science,26,0.8,71.4,Completed Python exercises
+166,Sebastián Sosa,Data Engineering,33,5.5,70.9,Read documentation and took notes
+167,Sebastián Álvarez,Machine Learning,27,7.4,65.7,Practiced pandas data cleaning
+168,Rocío Díaz,Data Science,19,1.8,96.6,Reviewed statistics concepts
+169,Rocío Herrera,Machine Learning,33,2.5,90.4,Reviewed SQL joins and window functions
+170,Benjamín Rodríguez,Data Science,32,2.0,96.3,Built regression baseline
+171,Sofía Pérez,Data Engineering,19,5.5,72.9,Studied feature engineering
+172,Milagros Gómez,Data Science,40,5.3,73.0,Read documentation and took notes
+173,Tomás González,Data Engineering,34,1.8,98.3,Studied feature engineering
+174,Valentina Fernández,Machine Learning,45,3.1,90.4,Reviewed statistics concepts
+175,Delfina Flores,Data Engineering,42,7.2,63.6,Completed Python exercises
+176,Ignacio Álvarez,Data Engineering,51,7.4,79.2,Worked on ETL pipeline module
+177,Catalina Álvarez,Data Engineering,39,5.2,84.9,Reviewed SQL joins and window functions
+178,Florencia Sánchez,Machine Learning,37,5.5,69.7,Studied feature engineering
+179,Julieta López,Data Engineering,44,5.5,72.1,Practiced pandas data cleaning
+180,Delfina Benítez,Data Science,43,4.6,55.0,Studied feature engineering
+181,Lucas Álvarez,Machine Learning,38,4.0,74.9,Worked on ETL pipeline module
+182,Franco Ramírez,Machine Learning,28,5.4,67.8,Refactored data transformation script
+183,Tomás Gómez,Data Engineering,37,2.2,64.0,Completed Python exercises
+184,Valentina Pérez,Data Science,22,3.9,94.9,Refactored data transformation script
+185,Lucas Aguirre,Machine Learning,42,4.2,66.0,Completed Python exercises
+186,Sebastián Fernández,Data Science,32,1.8,98.1,Read documentation and took notes
+187,Agustín Rodríguez,Machine Learning,33,7.4,60.5,Practiced pandas data cleaning
+188,Rocío Ruiz,Machine Learning,51,7.9,81.8,Completed weekly quiz
+189,Delfina Pereyra,Machine Learning,45,6.7,79.7,Practiced pandas data cleaning
+190,Florencia Ramírez,Data Science,34,6.1,92.8,Studied feature engineering
+191,Gonzalo Flores,Data Science,33,2.6,58.5,Studied feature engineering
+192,Martina García,Data Science,38,7.2,58.6,Practiced pandas data cleaning
+193,Martina Torres,Machine Learning,27,5.8,57.9,Reviewed statistics concepts
+194,Tomás Acosta,Data Science,44,1.0,92.5,Reviewed statistics concepts
+195,Sebastián Benítez,Machine Learning,19,6.9,89.5,Reviewed statistics concepts
+196,Victoria González,Data Science,37,6.2,93.4,Reviewed statistics concepts
+197,Julieta Pereyra,Machine Learning,52,6.5,95.4,Completed weekly quiz
+198,Martina García,Data Science,49,0.7,70.1,Reviewed statistics concepts
+199,Florencia Díaz,Data Science,26,7.9,79.0,Reviewed statistics concepts
+200,Lautaro Benítez,Machine Learning,19,1.1,74.3,Completed weekly quiz
+201,Lucía Rodríguez,Data Science,42,3.0,75.5,Built regression baseline
+202,Gonzalo Torres,Data Science,44,2.4,58.7,Completed Python exercises
+203,Florencia Acosta,Data Engineering,40,2.2,58.1,Completed Python exercises
+204,Gonzalo González,Data Engineering,30,6.8,83.0,Worked on ETL pipeline module
+205,Nicolás Ramírez,Machine Learning,25,4.7,64.8,Studied feature engineering
+206,Gonzalo Sosa,Data Engineering,25,6.3,62.4,Studied feature engineering
+207,Camila Benítez,Data Engineering,37,4.8,95.9,Reviewed statistics concepts
+208,Benjamín Aguirre,Data Engineering,22,4.9,92.4,Worked on ETL pipeline module
+209,Camila Aguirre,Data Science,25,6.5,80.5,Completed Python exercises
+210,Catalina Acosta,Data Science,41,1.0,84.1,Completed Python exercises
+211,Milagros Álvarez,Data Science,24,3.8,71.3,Completed weekly quiz
+212,Ignacio López,Data Science,29,6.0,98.4,Studied feature engineering
+213,Delfina Acosta,Data Science,47,3.8,87.9,Studied feature engineering
+214,Tomás Pérez,Data Engineering,35,7.1,66.0,Completed weekly quiz
+215,Lautaro Medina,Machine Learning,42,3.0,77.2,Built regression baseline
+216,Lucía Ramírez,Data Engineering,40,6.5,70.3,Refactored data transformation script
+217,Ignacio García,Machine Learning,18,4.4,63.6,Worked on ETL pipeline module
+218,Florencia Álvarez,Data Science,53,6.2,86.1,Completed weekly quiz
