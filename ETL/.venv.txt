@@ -1,0 +1,3 @@
+CSV_PATH=data/raw_study_sessions.csv
+API_URL=https://jsonplaceholder.typicode.com/users
+DATABASE_URL=postgresql://USUARIO:PASSWORD@HOST/neondb?sslmode=require
