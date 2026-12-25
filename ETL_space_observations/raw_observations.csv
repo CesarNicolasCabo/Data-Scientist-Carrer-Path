@@ -1,0 +1,701 @@
+obs_id,planet_name,host_star,discovery_year,orbital_period_days,radius_value,radius_unit,mass_earth,equilibrium_temp_k,detection_method,snr,notes
+OBS-0001, Kepler-442 b ,Kepler-442,2015,112305,1.34,R_earth,2.36,233.0,Transit,18.4,Confirmed habitable zone candidate
+OBS-0002,HD 209458 b,HD 209458,1999,3.5247,1.38,R_jupiter,220.0,1449.0,Radial Velocity,42.1,Hot Jupiter; well studied
+OBS-0003,TRAPPIST-1 e,TRAPPIST-1,2017,6.1010,0.92,R_earth,,251.3,Transit,12.0,
+OBS-0004,TOI-700 d,TOI-700,2020,37.4239,1.14,R_earth,1.72,268.5,transit,9.8,TESS detection
+OBS-0005,Gliese 581 g,Gliese 581,2010,-36.56,1.50,R_earth,3.1,228.0,Radial Velocity,3.1,Negative period typo in raw log
+OBS-0006,55 Cnc e,55 Cnc,2004,0.7365,1.91,R_earth,7.99,1958.0,Transit,65.2,Super-Earth
+OBS-0007,Kepler-16 b,Kepler-16,2011,228776,0.7538,R_jupiter,105.8,200.0,TRANSIT,21.5,Circumbinary planet
+OBS-0008,HD 189733 b,HD 189733,2005,2.2185,14.5,R_earth,358.0,1200.0,Radial Velocity,,High temp; missing SNR
+OBS-0009,TRAPPIST-1 e,TRAPPIST-1,2017,6.1010,0.92,R_earth,0.69,251.3,Transit,12.0,Duplicate observation row
+OBS-0010,WASP-12 b,WASP-12,2008,1.0914,1.90,R_jupiter,447.0,2580.0,Transit,51.0,Extreme irradiation
+OBS-0011,Proxima Centauri b,Proxima Centauri,2016,11186,1.07,R_earth,1.17,234.0,Radial Velocity,-4.5,Invalid negative SNR
+OBS-0012,K2-18 b,K2-18,2015,32.9400,2.61,R_earth,8.63,265.0,Transit,15.7,Sub-Neptune / Hycean candidate
+OBS-0013,LHS 1140 b,LHS 1140,2017,24.7372,1.73,R_earth,6.98,226.0,transit,22.4,
+OBS-0014,HR 8799 e,HR 8799,2010,16425.0,1.25,R_jupiter,2224.0,1150.0,Imaging,30.2,Direct imaging detection
+OBS-0015,  Kepler-442 c  ,Kepler-442,2016,114210,1.29,R_earth,,229.4,Transit,14.1,Confirmed habitable zone candidate
+OBS-0016,HD 209458 c,HD 209458,2001,3.4981,1.41,R_jupiter,215.3,1470.5,radial velocity,39.8,Hot Jupiter; well studied
+OBS-0017,TOI-700 e,TOI-700,2023,27.8098,0.95,R_earth,0.82,273.0,Transit,11.2,TESS detection
+OBS-0018,55 Cnc f,55 Cnc,2007,260.7,2.10,R_earth,45.8,312.0,Radial Velocity,18.9,
+OBS-0019,WASP-12 c,WASP-12,2012,1.1205,1.88,R_jupiter,432.5,8450.2,Transit,48.3,Extreme thermal outlier
+OBS-0020,K2-18 c,K2-18,2017,8962,2.36,R_earth,5.62,363.0,Transit,,High stellar activity noise
+OBS-0021,TRAPPIST-1 f,TRAPPIST-1,2017,9.2075,1.04,R_earth,1.04,219.0,TRANSIT,13.5,Confirmed habitable zone candidate
+OBS-0022,HD 189733 c,HD 189733,2008,-2310,13.9,R_earth,349.1,1235.0,Radial Velocity,27.0,Negative period typo in raw log
+OBS-0023,LHS 1140 c,LHS 1140,2018,3.7779,1.28,R_earth,1.81,438.0,Transit,19.3,TESS detection
+OBS-0024,Proxima Centauri c,Proxima Centauri,2019,1928.0,1.45,R_earth,7.0,39.0,Radial Velocity,6.2,High stellar activity noise
+OBS-0025,Kepler-16 c,Kepler-16,2013,231.50,0.74,R_jupiter,102.4,198.5,Transit,20.1,
+OBS-0026,HR 8799 d,HR 8799,2008,36500.0,1.21,R_jupiter,2200.0,1050.0,imaging,28.7,Direct imaging detection
+OBS-0027,  TOI-700 b  ,TOI-700,2020,9977,1.01,R_earth,1.07,417.0,Transit,16.4,TESS detection
+OBS-0028,Kepler-442 b,Kepler-442,2015,112305,1.34,R_earth,2.36,233.0,Transit,18.4,Duplicate observation row
+OBS-0029,TRAPPIST-1 g,TRAPPIST-1,2017,12.3524,1.13,R_earth,1.32,199.0,Transit,-2.1,Invalid negative SNR
+OBS-0030,55 Cnc b,55 Cnc,1996,14.6516,1.30,R_jupiter,263.9,700.0,Radial Velocity,55.0,
+OBS-0031,HD 209458 d,HD 209458,2003,3.6012,1.35,R_jupiter,,1420.0,Radial Velocity,41.2,Hot Jupiter; well studied
+OBS-0032,WASP-12 d,WASP-12,2015,1.0501,1.94,R_jupiter,455.2,2610.0,transit,49.7,Extreme irradiation
+OBS-0033,K2-18 d,K2-18,2019,33105,2.58,R_earth,8.45,261.2,Transit,16.0,Sub-Neptune / Hycean candidate
+OBS-0034,LHS 1140 d,LHS 1140,2021,25012,1.76,R_earth,7.12,223.8,Transit,,
+OBS-0035,HD 189733 d,HD 189733,2010,2198,14.8,R_earth,362.5,1190.0,radial velocity,31.4,High stellar activity noise
+OBS-0036,Proxima Centauri d,Proxima Centauri,2022,5122,0.81,R_earth,0.26,360.0,Radial Velocity,8.5,
+OBS-0037,Kepler-16 d,Kepler-16,2014,225.44,0.77,R_jupiter,108.1,9120.4,Transit,22.9,Extreme thermal outlier
+OBS-0038,HR 8799 c,HR 8799,2008,69000.0,1.28,R_jupiter,2250.0,1010.0,Imaging,32.5,Direct imaging detection
+OBS-0039,TRAPPIST-1 b,TRAPPIST-1,2016,1.5108,1.12,R_earth,1.37,400.0,Transit,24.1,TESS detection
+OBS-0040,  55 Cnc c  ,55 Cnc,2002,44398,0.89,R_jupiter,54.5,480.0,Radial Velocity,29.8,
+OBS-0041,Kepler-442 d,Kepler-442,2018,-110.90,1.31,R_earth,2.29,235.1,Transit,15.2,Negative period typo in raw log
+OBS-0042,TOI-700 c,TOI-700,2020,16.0511,2.63,R_earth,7.48,349.0,TRANSIT,17.6,TESS detection
+OBS-0043,HD 209458 b,HD 209458,1999,3.5247,1.38,R_jupiter,220.0,1449.0,Radial Velocity,42.1,Duplicate observation row
+OBS-0044,WASP-12 b,WASP-12,2008,1.0914,1.90,R_jupiter,447.0,2580.0,Transit,-6.8,Invalid negative SNR
+OBS-0045,K2-18 b,K2-18,2015,32.9400,2.61,R_earth,8.63,265.0,Transit,15.7,Sub-Neptune / Hycean candidate
+OBS-0046,LHS 1140 e,LHS 1140,2022,24301,1.69,R_earth,,229.1,Transit,20.8,Confirmed habitable zone candidate
+OBS-0047,HD 189733 b,HD 189733,2005,2.2185,14.5,R_earth,358.0,1200.0,Radial Velocity,33.9,
+OBS-0048,Proxima Centauri e,Proxima Centauri,2023,11402,1.09,R_earth,1.21,231.5,radial velocity,7.9,High stellar activity noise
+OBS-0049,Kepler-16 b,Kepler-16,2011,228776,0.7538,R_jupiter,105.8,200.0,Transit,21.5,Circumbinary planet
+OBS-0050,HR 8799 b,HR 8799,2008,167000.0,1.20,R_jupiter,1600.0,870.0,imaging,26.3,Direct imaging detection
+OBS-0051,TRAPPIST-1 c,TRAPPIST-1,2016,2.4218,1.10,R_earth,1.31,342.0,Transit,21.0,
+OBS-0052,  55 Cnc d  ,55 Cnc,2002,4825.0,1.15,R_jupiter,992.0,95.0,Radial Velocity,,
+OBS-0053,Kepler-442 e,Kepler-442,2019,113.85,1.36,R_earth,2.41,230.2,transit,14.8,Confirmed habitable zone candidate
+OBS-0054,TOI-700 f,TOI-700,2024,38012,1.17,R_earth,1.79,264.8,Transit,10.5,TESS detection
+OBS-0055,HD 209458 e,HD 209458,2005,3410,1.42,R_jupiter,225.4,10250.0,Radial Velocity,40.0,Extreme thermal outlier
+OBS-0056,WASP-12 e,WASP-12,2016,1105,1.87,R_jupiter,441.2,2565.0,TRANSIT,50.2,Extreme irradiation
+OBS-0057,K2-18 e,K2-18,2020,-31.85,2.59,R_earth,8.51,268.4,Transit,14.9,Negative period typo in raw log
+OBS-0058,LHS 1140 f,LHS 1140,2023,25180,1.75,R_earth,7.05,221.0,Transit,21.9,
+OBS-0059,HD 189733 e,HD 189733,2012,2280,14.2,R_earth,351.0,1215.0,Radial Velocity,-1.4,Invalid negative SNR
+OBS-0060,Proxima Centauri f,Proxima Centauri,2024,10.95,1.04,R_earth,1.12,238.0,Radial Velocity,9.1,High stellar activity noise
+OBS-0061,Kepler-16 e,Kepler-16,2016,230.10,0.76,R_jupiter,106.9,199.2,Transit,20.7,Circumbinary planet
+OBS-0062,HR 8799 f,HR 8799,2012,17500.0,1.24,R_jupiter,2180.0,1120.0,Imaging,,Direct imaging detection
+OBS-0063,TRAPPIST-1 d,TRAPPIST-1,2016,4.0496,0.79,R_earth,0.39,288.0,transit,18.2,Confirmed habitable zone candidate
+OBS-0064,55 Cnc g,55 Cnc,2010,752,1.95,R_earth,,1930.0,Transit,62.4,Super-Earth
+OBS-0065,  Kepler-442 f  ,Kepler-442,2020,111.12,1.33,R_earth,2.33,234.8,Transit,16.5,Confirmed habitable zone candidate
+OBS-0066,TOI-700 g,TOI-700,2025,36.89,1.12,R_earth,1.68,270.1,Transit,11.8,TESS detection
+OBS-0067,HD 209458 f,HD 209458,2007,3589,1.37,R_jupiter,218.5,1435.0,radial velocity,41.8,Hot Jupiter; well studied
+OBS-0068,WASP-12 f,WASP-12,2018,1082,1.92,R_jupiter,450.1,2595.0,Transit,52.1,Extreme irradiation
+OBS-0069,K2-18 f,K2-18,2021,33.42,2.64,R_earth,8.79,262.0,TRANSIT,15.3,Sub-Neptune / Hycean candidate
+OBS-0070,LHS 1140 g,LHS 1140,2024,24.51,1.71,R_earth,6.89,227.5,Transit,22.1,
+OBS-0071,HD 189733 f,HD 189733,2014,2175,14.9,R_earth,365.2,7800.6,Radial Velocity,30.9,Extreme thermal outlier
+OBS-0072,Proxima Centauri g,Proxima Centauri,2025,11.31,1.06,R_earth,1.15,232.9,Radial Velocity,8.2,
+OBS-0073,Kepler-16 f,Kepler-16,2018,-229.10,0.75,R_jupiter,104.2,201.1,Transit,21.0,Negative period typo in raw log
+OBS-0074,HR 8799 g,HR 8799,2014,18200.0,1.26,R_jupiter,2240.0,1080.0,imaging,29.4,Direct imaging detection
+OBS-0075,TRAPPIST-1 e,TRAPPIST-1,2017,6.1010,0.92,R_earth,0.69,251.3,Transit,12.0,Duplicate observation row
+OBS-0076,55 Cnc b,55 Cnc,1996,14.6516,1.30,R_jupiter,263.9,700.0,Radial Velocity,-3.7,Invalid negative SNR
+OBS-0077,Kepler-442 g,Kepler-442,2021,115.04,1.38,R_earth,,228.0,Transit,13.9,Confirmed habitable zone candidate
+OBS-0078,  TOI-700 d  ,TOI-700,2020,37.4239,1.14,R_earth,1.72,268.5,Transit,9.8,TESS detection
+OBS-0079,HD 209458 g,HD 209458,2009,3475,1.40,R_jupiter,222.1,1458.0,Radial Velocity,,
+OBS-0080,WASP-12 g,WASP-12,2019,1112,1.89,R_jupiter,445.0,2572.0,transit,49.4,Extreme irradiation
+OBS-0081,K2-18 g,K2-18,2022,32.51,2.57,R_earth,8.40,267.9,Transit,16.2,Sub-Neptune / Hycean candidate
+OBS-0082,LHS 1140 b,LHS 1140,2017,24.7372,1.73,R_earth,6.98,226.0,Transit,22.4,Duplicate observation row
+OBS-0083,HD 189733 g,HD 189733,2015,2240,14.4,R_earth,356.8,1205.0,radial velocity,32.1,High stellar activity noise
+OBS-0084,Proxima Centauri b,Proxima Centauri,2016,11186,1.07,R_earth,1.17,234.0,Radial Velocity,7.6,
+OBS-0085,Kepler-16 g,Kepler-16,2020,227.30,0.74,R_jupiter,103.5,202.0,TRANSIT,20.4,Circumbinary planet
+OBS-0086,HR 8799 e,HR 8799,2010,16425.0,1.25,R_jupiter,2224.0,1150.0,Imaging,30.2,Duplicate observation row
+OBS-0087,TRAPPIST-1 h,TRAPPIST-1,2017,18.7679,0.77,R_earth,0.33,173.0,Transit,10.1,
+OBS-0088,55 Cnc e,55 Cnc,2004,0.7365,1.91,R_earth,7.99,1958.0,Transit,65.2,Duplicate observation row
+OBS-0089,Kepler-442 b,Kepler-442,2015,112305,1.34,R_earth,2.36,8920.5,Transit,17.9,Extreme thermal outlier
+OBS-0090,  TOI-700 b  ,TOI-700,2020,9977,1.01,R_earth,,417.0,Transit,16.4,TESS detection
+OBS-0091,HD 209458 b,HD 209458,1999,-3.5247,1.38,R_jupiter,220.0,1449.0,Radial Velocity,42.1,Negative period typo in raw log
+OBS-0092,WASP-12 b,WASP-12,2008,1.0914,1.90,R_jupiter,447.0,2580.0,Transit,51.0,Extreme irradiation
+OBS-0093,K2-18 b,K2-18,2015,32.9400,2.61,R_earth,8.63,265.0,transit,15.7,Sub-Neptune / Hycean candidate
+OBS-0094,LHS 1140 c,LHS 1140,2018,3.7779,1.28,R_earth,1.81,438.0,Transit,,
+OBS-0095,HD 189733 b,HD 189733,2005,2.2185,14.5,R_earth,358.0,1200.0,Radial Velocity,33.9,Duplicate observation row
+OBS-0096,Proxima Centauri c,Proxima Centauri,2019,1928.0,1.45,R_earth,7.0,39.0,radial velocity,-5.2,Invalid negative SNR
+OBS-0097,Kepler-16 b,Kepler-16,2011,228776,0.7538,R_jupiter,105.8,200.0,Transit,21.5,Circumbinary planet
+OBS-0098,HR 8799 d,HR 8799,2008,36500.0,1.21,R_jupiter,2200.0,1050.0,Imaging,28.7,Direct imaging detection
+OBS-0099,TRAPPIST-1 f,TRAPPIST-1,2017,9.2075,1.04,R_earth,1.04,219.0,TRANSIT,13.5,Confirmed habitable zone candidate
+OBS-0100,55 Cnc f,55 Cnc,2007,260.7,2.10,R_earth,45.8,312.0,Radial Velocity,18.9,
+OBS-0101,Kepler-442 c,Kepler-442,2016,114210,1.29,R_earth,2.21,229.4,Transit,14.1,Confirmed habitable zone candidate
+OBS-0102,  HD 209458 c  ,HD 209458,2001,3.4981,1.41,R_jupiter,215.3,1470.5,radial velocity,39.8,Hot Jupiter; well studied
+OBS-0103,TOI-700 e,TOI-700,2023,27.8098,0.95,R_earth,,273.0,Transit,11.2,TESS detection
+OBS-0104,55 Cnc f,55 Cnc,2007,260.7,2.10,R_earth,45.8,312.0,Radial Velocity,18.9,
+OBS-0105,WASP-12 c,WASP-12,2012,-1.1205,1.88,R_jupiter,432.5,2590.0,TRANSIT,48.3,Negative period typo in raw log
+OBS-0106,K2-18 c,K2-18,2017,8962,2.36,R_earth,5.62,363.0,Transit,,High stellar activity noise
+OBS-0107,TRAPPIST-1 f,TRAPPIST-1,2017,9.2075,1.04,R_earth,1.04,219.0,Transit,13.5,Confirmed habitable zone candidate
+OBS-0108,HD 189733 c,HD 189733,2008,2210,13.9,R_earth,349.1,1235.0,Radial Velocity,-3.4,Invalid negative SNR
+OBS-0109,LHS 1140 c,LHS 1140,2018,3.7779,1.28,R_earth,1.81,438.0,transit,19.3,TESS detection
+OBS-0110,Proxima Centauri c,Proxima Centauri,2019,1928.0,1.45,R_earth,7.0,39.0,Radial Velocity,6.2,High stellar activity noise
+OBS-0111,Kepler-16 c,Kepler-16,2013,231.50,0.74,R_jupiter,102.4,9450.0,Transit,20.1,Extreme thermal outlier
+OBS-0112,HR 8799 d,HR 8799,2008,36500.0,1.21,R_jupiter,2200.0,1050.0,Imaging,28.7,Direct imaging detection
+OBS-0113,TOI-700 b,TOI-700,2020,9977,1.01,R_earth,1.07,417.0,Transit,16.4,Duplicate observation row
+OBS-0114,  Kepler-442 b  ,Kepler-442,2015,112305,1.34,R_earth,2.36,233.0,Transit,18.4,Confirmed habitable zone candidate
+OBS-0115,TRAPPIST-1 g,TRAPPIST-1,2017,12.3524,1.13,R_earth,,199.0,TRANSIT,10.8,
+OBS-0116,55 Cnc b,55 Cnc,1996,14.6516,1.30,R_jupiter,263.9,700.0,Radial Velocity,55.0,
+OBS-0117,HD 209458 d,HD 209458,2003,3.6012,1.35,R_jupiter,219.0,1420.0,radial velocity,41.2,Hot Jupiter; well studied
+OBS-0118,WASP-12 d,WASP-12,2015,1.0501,1.94,R_jupiter,455.2,2610.0,Transit,49.7,Extreme irradiation
+OBS-0119,K2-18 d,K2-18,2019,-33105,2.58,R_earth,8.45,261.2,Transit,16.0,Negative period typo in raw log
+OBS-0120,LHS 1140 d,LHS 1140,2021,25012,1.76,R_earth,7.12,223.8,Transit,,
+OBS-0121,HD 189733 d,HD 189733,2010,2198,14.8,R_earth,362.5,1190.0,Radial Velocity,31.4,High stellar activity noise
+OBS-0122,Proxima Centauri d,Proxima Centauri,2022,5122,0.81,R_earth,0.26,360.0,transit,-1.9,Invalid negative SNR
+OBS-0123,Kepler-16 d,Kepler-16,2014,225.44,0.77,R_jupiter,108.1,201.5,Transit,22.9,
+OBS-0124,HR 8799 c,HR 8799,2008,69000.0,1.28,R_jupiter,2250.0,1010.0,Imaging,32.5,Direct imaging detection
+OBS-0125,  TRAPPIST-1 b  ,TRAPPIST-1,2016,1.5108,1.12,R_earth,1.37,400.0,Transit,24.1,TESS detection
+OBS-0126,55 Cnc c,55 Cnc,2002,44398,0.89,R_jupiter,54.5,480.0,Radial Velocity,29.8,
+OBS-0127,Kepler-442 d,Kepler-442,2018,110.90,1.31,R_earth,,235.1,TRANSIT,15.2,
+OBS-0128,TOI-700 c,TOI-700,2020,16.0511,2.63,R_earth,7.48,349.0,Transit,17.6,TESS detection
+OBS-0129,HD 209458 b,HD 209458,1999,3.5247,1.38,R_jupiter,220.0,1449.0,Radial Velocity,42.1,Duplicate observation row
+OBS-0130,WASP-12 b,WASP-12,2008,1.0914,1.90,R_jupiter,447.0,2580.0,Transit,51.0,Extreme irradiation
+OBS-0131,K2-18 b,K2-18,2015,32.9400,2.61,R_earth,8.63,7890.4,transit,15.7,Extreme thermal outlier
+OBS-0132,LHS 1140 e,LHS 1140,2022,24301,1.69,R_earth,6.85,229.1,Transit,20.8,Confirmed habitable zone candidate
+OBS-0133,HD 189733 b,HD 189733,2005,2.2185,14.5,R_earth,358.0,1200.0,Radial Velocity,,
+OBS-0134,Proxima Centauri e,Proxima Centauri,2023,11402,1.09,R_earth,1.21,231.5,radial velocity,7.9,High stellar activity noise
+OBS-0135,Kepler-16 b,Kepler-16,2011,228776,0.7538,R_jupiter,105.8,200.0,Transit,21.5,Circumbinary planet
+OBS-0136,HR 8799 b,HR 8799,2008,-167000.0,1.20,R_jupiter,1600.0,870.0,imaging,26.3,Negative period typo in raw log
+OBS-0137,  TRAPPIST-1 c  ,TRAPPIST-1,2016,2.4218,1.10,R_earth,1.31,342.0,Transit,21.0,
+OBS-0138,55 Cnc d,55 Cnc,2002,4825.0,1.15,R_jupiter,992.0,95.0,Radial Velocity,-6.1,Invalid negative SNR
+OBS-0139,Kepler-442 e,Kepler-442,2019,113.85,1.36,R_earth,2.41,230.2,Transit,14.8,Confirmed habitable zone candidate
+OBS-0140,TOI-700 f,TOI-700,2024,38012,1.17,R_earth,1.79,264.8,TRANSIT,10.5,TESS detection
+OBS-0141,HD 209458 e,HD 209458,2005,3410,1.42,R_jupiter,,1460.0,Radial Velocity,40.0,Hot Jupiter; well studied
+OBS-0142,WASP-12 e,WASP-12,2016,1105,1.87,R_jupiter,441.2,2565.0,Transit,50.2,Extreme irradiation
+OBS-0143,K2-18 e,K2-18,2020,31.85,2.59,R_earth,8.51,268.4,transit,14.9,
+OBS-0144,LHS 1140 f,LHS 1140,2023,25180,1.75,R_earth,7.05,221.0,Transit,21.9,
+OBS-0145,HD 189733 e,HD 189733,2012,2280,14.2,R_earth,351.0,1215.0,Radial Velocity,28.4,High stellar activity noise
+OBS-0146,Proxima Centauri f,Proxima Centauri,2024,10.95,1.04,R_earth,1.12,238.0,Radial Velocity,,
+OBS-0147,Kepler-16 e,Kepler-16,2016,230.10,0.76,R_jupiter,106.9,199.2,Transit,20.7,Circumbinary planet
+OBS-0148,HR 8799 f,HR 8799,2012,17500.0,1.24,R_jupiter,2180.0,10340.0,Imaging,29.1,Extreme thermal outlier
+OBS-0149,  TRAPPIST-1 d  ,TRAPPIST-1,2016,4.0496,0.79,R_earth,0.39,288.0,Transit,18.2,Confirmed habitable zone candidate
+OBS-0150,55 Cnc g,55 Cnc,2010,752,1.95,R_earth,8.12,1930.0,TRANSIT,62.4,Super-Earth
+OBS-0151,Kepler-442 f,Kepler-442,2020,111.12,1.33,R_earth,2.33,234.8,Transit,16.5,Confirmed habitable zone candidate
+OBS-0152,TOI-700 g,TOI-700,2025,-36.89,1.12,R_earth,1.68,270.1,Transit,11.8,Negative period typo in raw log
+OBS-0153,HD 209458 f,HD 209458,2007,3589,1.37,R_jupiter,,1435.0,radial velocity,41.8,Hot Jupiter; well studied
+OBS-0154,WASP,,,,,,,,,,
+OBS-0155,K2-18 f,K2-18,2021,33.42,2.64,R_earth,8.79,262.0,Transit,-2.9,Invalid negative SNR
+OBS-0156,LHS 1140 g,LHS 1140,2024,24.51,1.71,R_earth,6.89,227.5,Transit,22.1,
+OBS-0157,HD 189733 f,HD 189733,2014,2175,14.9,R_earth,365.2,1185.0,Radial Velocity,30.9,High stellar activity noise
+OBS-0158,Proxima Centauri g,Proxima Centauri,2025,11.31,1.06,R_earth,1.15,232.9,transit,8.2,
+OBS-0159,Kepler-16 f,Kepler-16,2018,229.10,0.75,R_jupiter,104.2,201.1,Transit,21.0,Circumbinary planet
+OBS-0160,HR 8799 g,HR 8799,2014,18200.0,1.26,R_jupiter,2240.0,1080.0,Imaging,29.4,Direct imaging detection
+OBS-0161,TRAPPIST-1 e,TRAPPIST-1,2017,6.1010,0.92,R_earth,0.69,251.3,Transit,12.0,Duplicate observation row
+OBS-0162,  55 Cnc b  ,55 Cnc,1996,14.6516,1.30,R_jupiter,263.9,700.0,Radial Velocity,55.0,
+OBS-0163,Kepler-442 g,Kepler-442,2021,115.04,1.38,R_earth,2.39,228.0,Transit,,
+OBS-0164,TOI-700 d,TOI-700,2020,37.4239,1.14,R_earth,1.72,268.5,TRANSIT,9.8,TESS detection
+OBS-0165,HD 209458 g,HD 209458,2009,3475,1.40,R_jupiter,222.1,1458.0,Radial Velocity,40.5,Hot Jupiter; well studied
+OBS-0166,WASP-12 g,WASP-12,2019,1112,1.89,R_jupiter,445.0,8670.0,Transit,49.4,Extreme thermal outlier
+OBS-0167,K2-18 g,K2-18,2022,32.51,2.57,R_earth,8.40,267.9,transit,16.2,Sub-Neptune / Hycean candidate
+OBS-0168,LHS 1140 b,LHS 1140,2017,24.7372,1.73,R_earth,6.98,226.0,Transit,22.4,Duplicate observation row
+OBS-0169,HD 189733 g,HD 189733,2015,-2240,14.4,R_earth,356.8,1205.0,Radial Velocity,32.1,Negative period typo in raw log
+OBS-0170,Proxima Centauri b,Proxima Centauri,2016,11186,1.07,R_earth,1.17,234.0,Radial Velocity,7.6,
+OBS-0171,Kepler-16 g,Kepler-16,2020,227.30,0.74,R_jupiter,103.5,202.0,Transit,-4.0,Invalid negative SNR
+OBS-0172,HR 8799 e,HR 8799,2010,16425.0,1.25,R_jupiter,2224.0,1150.0,Imaging,30.2,Direct imaging detection
+OBS-0173,  TRAPPIST-1 h  ,TRAPPIST-1,2017,18.7679,0.77,R_earth,,173.0,TRANSIT,10.1,
+OBS-0174,55 Cnc e,55 Cnc,2004,0.7365,1.91,R_earth,7.99,1958.0,Transit,65.2,Super-Earth
+OBS-0175,Kepler-442 b,Kepler-442,2015,112305,1.34,R_earth,2.36,233.0,Transit,18.4,Duplicate observation row
+OBS-0176,TOI-700 b,TOI-700,2020,9977,1.01,R_earth,1.07,417.0,transit,16.4,TESS detection
+OBS-0177,HD 209458 b,HD 209458,1999,3.5247,1.38,R_jupiter,220.0,1449.0,Radial Velocity,42.1,Hot Jupiter; well studied
+OBS-0178,WASP-12 b,WASP-12,2008,1.0914,1.90,R_jupiter,447.0,2580.0,Transit,51.0,Extreme irradiation
+OBS-0179,K2-18 b,K2-18,2015,32.9400,2.61,R_earth,8.63,265.0,Transit,,
+OBS-0180,LHS 1140 c,LHS 1140,2018,3.7779,1.28,R_earth,1.81,438.0,Radial Velocity,19.3,TESS detection
+OBS-0181,HD 189733 b,HD 189733,2005,2.2185,14.5,R_earth,358.0,1200.0,TRANSIT,33.9,High stellar activity noise
+OBS-0182,Proxima Centauri c,Proxima Centauri,2019,1928.0,1.45,R_earth,7.0,39.0,Radial Velocity,6.2,High stellar activity noise
+OBS-0183,Kepler-16 b,Kepler-16,2011,228776,0.7538,R_jupiter,105.8,200.0,Transit,21.5,Circumbinary planet
+OBS-0184,HR 8799 d,HR 8799,2008,36500.0,1.21,R_jupiter,2200.0,1050.0,imaging,28.7,Direct imaging detection
+OBS-0185,  TRAPPIST-1 f  ,TRAPPIST-1,2017,9.2075,1.04,R_earth,1.04,9810.5,Transit,13.5,Extreme thermal outlier
+OBS-0186,55 Cnc f,55 Cnc,2007,-260.7,2.10,R_earth,45.8,312.0,Radial Velocity,18.9,Negative period typo in raw log
+OBS-0187,Kepler-442 c,Kepler-442,2016,114210,1.29,R_earth,2.21,229.4,Transit,14.1,Confirmed habitable zone candidate
+OBS-0188,TOI-700 e,TOI-700,2023,27.8098,0.95,R_earth,0.82,273.0,transit,-1.2,Invalid negative SNR
+OBS-0189,HD 209458 c,HD 209458,2001,3.4981,1.41,R_jupiter,,1470.5,Radial Velocity,39.8,Hot Jupiter; well studied
+OBS-0190,WASP-12 c,WASP-12,2012,1.1205,1.88,R_jupiter,432.5,2590.0,TRANSIT,48.3,Extreme irradiation
+OBS-0191,K2-18 c,K2-18,2017,8962,2.36,R_earth,5.62,363.0,Transit,17.4,High stellar activity noise
+OBS-0192,TRAPPIST-1 g,TRAPPIST-1,2017,12.3524,1.13,R_earth,1.32,199.0,Transit,10.8,
+OBS-0193,HD 189733 c,HD 189733,2008,2210,13.9,R_earth,349.1,1235.0,radial velocity,29.6,High stellar activity noise
+OBS-0194,LHS 1140 d,LHS 1140,2021,25012,1.76,R_earth,7.12,223.8,Transit,,
+OBS-0195,Proxima Centauri d,Proxima Centauri,2022,5122,0.81,R_earth,0.26,360.0,Radial Velocity,8.5,
+OBS-0196,Kepler-16 c,Kepler-16,2013,231.50,0.74,R_jupiter,102.4,198.5,Transit,20.1,Circumbinary planet
+OBS-0197,  HR 8799 c  ,HR 8799,2008,69000.0,1.28,R_jupiter,2250.0,1010.0,Imaging,32.5,Direct imaging detection
+OBS-0198,TOI-700 b,TOI-700,2020,9977,1.01,R_earth,1.07,417.0,Transit,16.4,Duplicate observation row
+OBS-0199,55 Cnc b,55 Cnc,1996,14.6516,1.30,R_jupiter,263.9,700.0,TRANSIT,55.0,
+OBS-0200,Kepler-442 d,Kepler-442,2018,110.90,1.31,R_earth,2.29,235.1,Transit,15.2,Confirmed habitable zone candidate
+OBS-0201,TOI-700 c,TOI-700,2020,16.0511,2.63,R_earth,7.48,349.0,Transit,17.6,TESS detection
+OBS-0202,HD 209458 b,HD 209458,1999,3.5247,1.38,R_jupiter,220.0,1449.0,Radial Velocity,42.1,Duplicate observation row
+OBS-0203,  WASP-12 b  ,WASP-12,2008,1.0914,1.90,R_jupiter,447.0,2580.0,transit,51.0,Extreme irradiation
+OBS-0204,K2-18 b,K2-18,2015,32.9400,2.61,R_earth,,265.0,Transit,15.7,Sub-Neptune / Hycean candidate
+OBS-0205,LHS 1140 e,LHS 1140,2022,-24301,1.69,R_earth,6.85,229.1,TRANSIT,20.8,Negative period typo in raw log
+OBS-0206,HD 189733 b,HD 189733,2005,2.2185,14.5,R_earth,358.0,1200.0,Radial Velocity,,High stellar activity noise
+OBS-0207,Proxima Centauri e,Proxima Centauri,2023,11402,1.09,R_earth,1.21,231.5,Radial Velocity,-2.7,Invalid negative SNR
+OBS-0208,Kepler-16 b,Kepler-16,2011,228776,0.7538,R_jupiter,105.8,200.0,radial velocity,21.5,Circumbinary planet
+OBS-0209,HR 8799 b,HR 8799,2008,167000.0,1.20,R_jupiter,1600.0,870.0,Imaging,26.3,Direct imaging detection
+OBS-0210,TRAPPIST-1 c,TRAPPIST-1,2016,2.4218,1.10,R_earth,1.31,7940.0,Transit,21.0,Extreme thermal outlier
+OBS-0211,55 Cnc d,55 Cnc,2002,4825.0,1.15,R_jupiter,992.0,95.0,Transit,54.2,
+OBS-0212,Kepler-442 e,Kepler-442,2019,113.85,1.36,R_earth,2.41,230.2,transit,14.8,Confirmed habitable zone candidate
+OBS-0213,  TOI-700 f  ,TOI-700,2024,38012,1.17,R_earth,1.79,264.8,Transit,10.5,TESS detection
+OBS-0214,HD 209458 e,HD 209458,2005,3410,1.42,R_jupiter,225.4,1460.0,Radial Velocity,,
+OBS-0215,WASP-12 e,WASP-12,2016,1105,1.87,R_jupiter,441.2,2565.0,TRANSIT,50.2,Extreme irradiation
+OBS-0216,K2-18 e,K2-18,2020,31.85,2.59,R_earth,8.51,268.4,Transit,14.9,Duplicate observation row
+OBS-0217,LHS 1140 f,LHS 1140,2023,25180,1.75,R_earth,7.05,221.0,Radial Velocity,21.9,
+OBS-0218,HD 189733 e,HD 189733,2012,2280,14.2,R_earth,351.0,1215.0,Transit,-5.4,Invalid negative SNR
+OBS-0219,Proxima Centauri f,Proxima Centauri,2024,-10.95,1.04,R_earth,1.12,238.0,transit,9.1,Negative period typo in raw log
+OBS-0220,Kepler-16 e,Kepler-16,2016,230.10,0.76,R_jupiter,106.9,199.2,Transit,20.7,Circumbinary planet
+OBS-0221,HR 8799 f,HR 8799,2012,17500.0,1.24,R_jupiter,,1120.0,Imaging,29.1,Direct imaging detection
+OBS-0222,TRAPPIST-1 d,TRAPPIST-1,2016,4.0496,0.79,R_earth,0.39,288.0,TRANSIT,18.2,Confirmed habitable zone candidate
+OBS-0223,55 Cnc g,55 Cnc,2010,752,1.95,R_earth,8.12,1930.0,Radial Velocity,62.4,Super-Earth
+OBS-0224,  Kepler-442 f  ,Kepler-442,2020,111.12,1.33,R_earth,2.33,234.8,Transit,16.5,Confirmed habitable zone candidate
+OBS-0225,TOI-700 g,TOI-700,2025,36.89,1.12,R_earth,1.68,8510.3,Transit,11.8,Extreme thermal outlier
+OBS-0226,HD 209458 f,HD 209458,2007,3589,1.37,R_jupiter,218.5,1435.0,transit,41.8,Hot Jupiter; well studied
+OBS-0227,WASP-12 f,WASP-12,2018,1082,1.92,R_jupiter,450.1,2595.0,Transit,,
+OBS-0228,K2-18 f,K2-18,2021,33.42,2.64,R_earth,8.79,262.0,Radial Velocity,15.3,Sub-Neptune / Hycean candidate
+OBS-0229,LHS 1140 g,LHS 1140,2024,24.51,1.71,R_earth,6.89,227.5,Transit,22.1,Duplicate observation row
+OBS-0230,HD 189733 f,HD 189733,2014,2175,14.9,R_earth,365.2,1185.0,TRANSIT,30.9,High stellar activity noise
+OBS-0231,Proxima Centauri g,Proxima Centauri,2025,11.31,1.06,R_earth,1.15,232.9,Radial Velocity,-1.7,Invalid negative SNR
+OBS-0232,Kepler-16 f,Kepler-16,2018,-229.10,0.75,R_jupiter,104.2,201.1,Transit,21.0,Negative period typo in raw log
+OBS-0233,HR 8799 g,HR 8799,2014,18200.0,1.26,R_jupiter,2240.0,1080.0,imaging,29.4,Direct imaging detection
+OBS-0234,TRAPPIST-1 e,TRAPPIST-1,2017,6.1010,0.92,R_earth,0.69,251.3,Transit,12.0,Duplicate observation row
+OBS-0235,  55 Cnc b  ,55 Cnc,1996,14.6516,1.30,R_jupiter,,700.0,Radial Velocity,55.0,
+OBS-0236,Kepler-442 g,Kepler-442,2021,115.04,1.38,R_earth,2.39,228.0,Transit,13.9,Confirmed habitable zone candidate
+OBS-0237,TOI-700 d,TOI-700,2020,37.4239,1.14,R_earth,1.72,268.5,transit,9.8,TESS detection
+OBS-0238,HD 209458 g,HD 209458,2009,3475,1.40,R_jupiter,222.1,1458.0,Radial Velocity,40.5,Hot Jupiter; well studied
+OBS-0239,WASP-12 g,WASP-12,2019,1112,1.89,R_jupiter,445.0,2572.0,TRANSIT,,
+OBS-0240,K2-18 g,K2-18,2022,32.51,2.57,R_earth,8.40,267.9,Transit,16.2,Sub-Neptune / Hycean candidate
+OBS-0241,LHS 1140 b,LHS 1140,2017,24.7372,1.73,R_earth,6.98,10420.0,Radial Velocity,22.4,Extreme thermal outlier
+OBS-0242,HD 189733 g,HD 189733,2015,2240,14.4,R_earth,356.8,1205.0,Transit,32.1,High stellar activity noise
+OBS-0243,Proxima Centauri b,Proxima Centauri,2016,11186,1.07,R_earth,1.17,234.0,transit,7.6,
+OBS-0244,Kepler-16 g,Kepler-16,2020,227.30,0.74,R_jupiter,103.5,202.0,Transit,-3.2,Invalid negative SNR
+OBS-0245,HR 8799 e,HR 8799,2010,16425.0,1.25,R_jupiter,2224.0,1150.0,Imaging,30.2,Direct imaging detection
+OBS-0246,TRAPPIST-1 h,TRAPPIST-1,2017,-18.7679,0.77,R_earth,0.33,173.0,TRANSIT,10.1,Negative period typo in raw log
+OBS-0247,  55 Cnc e  ,55 Cnc,2004,0.7365,1.91,R_earth,7.99,1958.0,Transit,65.2,Super-Earth
+OBS-0248,Kepler-442 b,Kepler-442,2015,112305,1.34,R_earth,2.36,233.0,Transit,18.4,Duplicate observation row
+OBS-0249,TOI-700 b,TOI-700,2020,9977,1.01,R_earth,,417.0,Radial Velocity,16.4,TESS detection
+OBS-0250,HD 209458 b,HD 209458,1999,3.5247,1.38,R_jupiter,220.0,1449.0,Transit,42.1,Hot Jupiter; well studied
+OBS-0251,WASP-12 b,WASP-12,2008,1.0914,1.90,R_jupiter,447.0,2580.0,transit,51.0,Extreme irradiation
+OBS-0252,K2-18 b,K2-18,2015,32.9400,2.61,R_earth,8.63,265.0,Transit,,
+OBS-0253,LHS 1140 c,LHS 1140,2018,3.7779,1.28,R_earth,1.81,438.0,TRANSIT,19.3,TESS detection
+OBS-0254,HD 189733 b,HD 189733,2005,2.2185,14.5,R_earth,358.0,1200.0,Radial Velocity,33.9,High stellar activity noise
+OBS-0255,Proxima Centauri c,Proxima Centauri,2019,1928.0,1.45,R_earth,7.0,39.0,Transit,-4.9,Invalid negative SNR
+OBS-0256,Kepler-16 b,Kepler-16,2011,228776,0.7538,R_jupiter,105.8,200.0,Radial Velocity,21.5,Circumbinary planet
+OBS-0257,HR 8799 d,HR 8799,2008,36500.0,1.21,R_jupiter,2200.0,1050.0,imaging,28.7,Direct imaging detection
+OBS-0258,TRAPPIST-1 f,TRAPPIST-1,2017,9.2075,1.04,R_earth,1.04,219.0,Transit,13.5,Duplicate observation row
+OBS-0259,  55 Cnc f  ,55 Cnc,2007,260.7,2.10,R_earth,45.8,312.0,Transit,18.9,
+OBS-0260,Kepler-442 c,Kepler-442,2016,114210,1.29,R_earth,2.21,7320.8,TRANSIT,14.1,Extreme thermal outlier
+OBS-0261,TOI-700 e,TOI-700,2023,-27.8098,0.95,R_earth,0.82,273.0,Transit,11.2,Negative period typo in raw log
+OBS-0262,HD 209458 c,HD 209458,2001,3.4981,1.41,R_jupiter,,1470.5,Radial Velocity,39.8,Hot Jupiter; well studied
+OBS-0263,WASP-12 c,WASP-12,2012,1.1205,1.88,R_jupiter,432.5,2590.0,transit,48.3,Extreme irradiation
+OBS-0264,K2-18 c,K2-18,2017,8962,2.36,R_earth,5.62,363.0,Transit,17.4,High stellar activity noise
+OBS-0265,LHS 1140 d,LHS 1140,2021,25012,1.76,R_earth,7.12,223.8,Radial Velocity,,
+OBS-0266,HD 189733 c,HD 189733,2008,2210,13.9,R_earth,349.1,1235.0,Transit,29.6,High stellar activity noise
+OBS-0267,Proxima Centauri d,Proxima Centauri,2022,5122,0.81,R_earth,0.26,360.0,TRANSIT,-1.1,Invalid negative SNR
+OBS-0268,Kepler-16 c,Kepler-16,2013,231.50,0.74,R_jupiter,102.4,198.5,Transit,20.1,Circumbinary planet
+OBS-0269,HR 8799 c,HR 8799,2008,69000.0,1.28,R_jupiter,2250.0,1010.0,Imaging,32.5,Direct imaging detection
+OBS-0270,  TRAPPIST-1 b  ,TRAPPIST-1,2016,1.5108,1.12,R_earth,1.37,400.0,transit,24.1,TESS detection
+OBS-0271,55 Cnc c,55 Cnc,2002,44398,0.89,R_jupiter,54.5,480.0,Radial Velocity,29.8,Duplicate observation row
+OBS-0272,Kepler-442 d,Kepler-442,2018,110.90,1.31,R_earth,2.29,235.1,Transit,15.2,Confirmed habitable zone candidate
+OBS-0273,TOI-700 c,TOI-700,2020,16.0511,2.63,R_earth,,349.0,Transit,17.6,TESS detection
+OBS-0274,HD 209458 d,HD 209458,2003,3.6012,1.35,R_jupiter,219.0,1420.0,TRANSIT,41.2,Hot Jupiter; well studied
+OBS-0275,WASP-12 d,WASP-12,2015,-1.0501,1.94,R_jupiter,455.2,2610.0,Transit,49.7,Negative period typo in raw log
+OBS-0276,K2-18 d,K2-18,2019,33105,2.58,R_earth,8.45,261.2,transit,16.0,Sub-Neptune / Hycean candidate
+OBS-0277,LHS 1140 e,LHS 1140,2022,24301,1.69,R_earth,6.85,229.1,Radial Velocity,,
+OBS-0278,HD 189733 d,HD 189733,2010,2198,14.8,R_earth,362.5,1190.0,Transit,31.4,High stellar activity noise
+OBS-0279,Proxima Centauri e,Proxima Centauri,2023,11402,1.09,R_earth,1.21,231.5,Transit,-6.3,Invalid negative SNR
+OBS-0280,Kepler-16 d,Kepler-16,2014,225.44,0.77,R_jupiter,108.1,201.5,TRANSIT,22.9,Circumbinary planet
+OBS-0281,HR 8799 b,HR 8799,2008,167000.0,1.20,R_jupiter,1600.0,9180.4,Imaging,26.3,Extreme thermal outlier
+OBS-0282,TRAPPIST-1 c,TRAPPIST-1,2016,2.4218,1.10,R_earth,1.31,342.0,Transit,21.0,Duplicate observation row
+OBS-0283,  55 Cnc d  ,55 Cnc,2002,4825.0,1.15,R_jupiter,992.0,95.0,transit,54.2,
+OBS-0284,Kepler-442 e,Kepler-442,2019,113.85,1.36,R_earth,2.41,230.2,Radial Velocity,14.8,Confirmed habitable zone candidate
+OBS-0285,TOI-700 f,TOI-700,2024,38012,1.17,R_earth,,264.8,Transit,10.5,TESS detection
+OBS-0286,HD 209458 e,HD 209458,2005,3410,1.42,R_jupiter,225.4,1460.0,Transit,40.0,Hot Jupiter; well studied
+OBS-0287,WASP-12 e,WASP-12,2016,1105,1.87,R_jupiter,441.2,2565.0,TRANSIT,50.2,Extreme irradiation
+OBS-0288,K2-18 e,K2-18,2020,31.85,2.59,R_earth,8.51,268.4,Transit,,
+OBS-0289,LHS 1140 f,LHS 1140,2023,-25180,1.75,R_earth,7.05,221.0,transit,21.9,Negative period typo in raw log
+OBS-0290,HD 189733 e,HD 189733,2012,2280,14.2,R_earth,351.0,1215.0,Radial Velocity,28.4,High stellar activity noise
+OBS-0291,Proxima Centauri f,Proxima Centauri,2024,10.95,1.04,R_earth,1.12,238.0,Transit,-2.4,Invalid negative SNR
+OBS-0292,Kepler-16 e,Kepler-16,2016,230.10,0.76,R_jupiter,106.9,199.2,Transit,20.7,Circumbinary planet
+OBS-0293,HR 8799 f,HR 8799,2012,17500.0,1.24,R_jupiter,2180.0,1120.0,Imaging,29.1,Direct imaging detection
+OBS-0294,TRAPPIST-1 d,TRAPPIST-1,2016,4.0496,0.79,R_earth,0.39,288.0,TRANSIT,18.2,Confirmed habitable zone candidate
+OBS-0295,  55 Cnc g  ,55 Cnc,2010,752,1.95,R_earth,8.12,1930.0,Transit,62.4,Super-Earth
+OBS-0296,Kepler-442 f,Kepler-442,2020,111.12,1.33,R_earth,2.33,234.8,Transit,16.5,Duplicate observation row
+OBS-0297,TOI-700 g,TOI-700,2025,36.89,1.12,R_earth,,270.1,radial velocity,11.8,TESS detection
+OBS-0298,HD 209458 f,HD 209458,2007,3589,1.37,R_jupiter,218.5,1435.0,Transit,41.8,Hot Jupiter; well studied
+OBS-0299,WASP-12 f,WASP-12,2018,1082,1.92,R_jupiter,450.1,2595.0,Transit,52.1,Extreme irradiation
+OBS-0300,K2-18 f,K2-18,2021,33.42,2.64,R_earth,8.79,262.0,TRANSIT,15.3,Sub-Neptune / Hycean candidate
+OBS-0301,LHS 1140 g,LHS 1140,2024,24.51,1.71,R_earth,6.89,227.5,Transit,22.1,
+OBS-0302,  HD 189733 f  ,HD 189733,2014,2175,14.9,R_earth,365.2,1185.0,Radial Velocity,30.9,High stellar activity noise
+OBS-0303,Proxima Centauri g,Proxima Centauri,2025,11.31,1.06,R_earth,,232.9,radial velocity,8.2,
+OBS-0304,Kepler-16 f,Kepler-16,2018,229.10,0.75,R_jupiter,104.2,201.1,Transit,21.0,Circumbinary planet
+OBS-0305,HR 8799 g,HR 8799,2014,-18200.0,1.26,R_jupiter,2240.0,1080.0,Imaging,29.4,Negative period typo in raw log
+OBS-0306,TRAPPIST-1 e,TRAPPIST-1,2017,6.1010,0.92,R_earth,0.69,251.3,TRANSIT,,Duplicate observation row
+OBS-0307,55 Cnc b,55 Cnc,1996,14.6516,1.30,R_jupiter,263.9,700.0,Radial Velocity,55.0,
+OBS-0308,Kepler-442 g,Kepler-442,2021,115.04,1.38,R_earth,2.39,228.0,Transit,-3.5,Invalid negative SNR
+OBS-0309,TOI-700 d,TOI-700,2020,37.4239,1.14,R_earth,1.72,268.5,transit,9.8,TESS detection
+OBS-0310,HD 209458 g,HD 209458,2009,3475,1.40,R_jupiter,222.1,1458.0,Radial Velocity,40.5,Hot Jupiter; well studied
+OBS-0311,WASP-12 g,WASP-12,2019,1112,1.89,R_jupiter,445.0,9620.0,Transit,49.4,Extreme thermal outlier
+OBS-0312,K2-18 g,K2-18,2022,32.51,2.57,R_earth,8.40,267.9,Transit,16.2,Sub-Neptune / Hycean candidate
+OBS-0313,  LHS 1140 b  ,LHS 1140,2017,24.7372,1.73,R_earth,6.98,226.0,Transit,22.4,Duplicate observation row
+OBS-0314,HD 189733 g,HD 189733,2015,2240,14.4,R_earth,356.8,1205.0,Radial Velocity,32.1,High stellar activity noise
+OBS-0315,Proxima Centauri b,Proxima Centauri,2016,11186,1.07,R_earth,,234.0,Transit,7.6,
+OBS-0316,Kepler-16 g,Kepler-16,2020,227.30,0.74,R_jupiter,103.5,202.0,Transit,20.4,Circumbinary planet
+OBS-0317,HR 8799 e,HR 8799,2010,16425.0,1.25,R_jupiter,2224.0,1150.0,imaging,30.2,Direct imaging detection
+OBS-0318,TRAPPIST-1 h,TRAPPIST-1,2017,18.7679,0.77,R_earth,0.33,173.0,Transit,10.1,
+OBS-0319,55 Cnc e,55 Cnc,2004,-0.7365,1.91,R_earth,7.99,1958.0,TRANSIT,65.2,Negative period typo in raw log
+OBS-0320,Kepler-442 b,Kepler-442,2015,112305,1.34,R_earth,2.36,233.0,Transit,,Duplicate observation row
+OBS-0321,TOI-700 b,TOI-700,2020,9977,1.01,R_earth,1.07,417.0,Transit,16.4,TESS detection
+OBS-0322,HD 209458 b,HD 209458,1999,3.5247,1.38,R_jupiter,220.0,1449.0,radial velocity,-1.8,Invalid negative SNR
+OBS-0323,WASP-12 b,WASP-12,2008,1.0914,1.90,R_jupiter,447.0,2580.0,Transit,51.0,Extreme irradiation
+OBS-0324,K2-18 b,K2-18,2015,32.9400,2.61,R_earth,8.63,265.0,transit,15.7,Sub-Neptune / Hycean candidate
+OBS-0325,  LHS 1140 c  ,LHS 1140,2018,3.7779,1.28,R_earth,1.81,438.0,Transit,19.3,TESS detection
+OBS-0326,HD 189733 b,HD 189733,2005,2.2185,14.5,R_earth,358.0,1200.0,Radial Velocity,33.9,
+OBS-0327,Proxima Centauri c,Proxima Centauri,2019,1928.0,1.45,R_earth,,39.0,Radial Velocity,6.2,High stellar activity noise
+OBS-0328,Kepler-16 b,Kepler-16,2011,228776,0.7538,R_jupiter,105.8,200.0,Transit,21.5,Circumbinary planet
+OBS-0329,HR 8799 d,HR 8799,2008,36500.0,1.21,R_jupiter,2200.0,1050.0,Imaging,28.7,Duplicate observation row
+OBS-0330,TRAPPIST-1 f,TRAPPIST-1,2017,9.2075,1.04,R_earth,1.04,219.0,TRANSIT,13.5,Confirmed habitable zone candidate
+OBS-0331,55 Cnc f,55 Cnc,2007,260.7,2.10,R_earth,45.8,8140.2,Radial Velocity,18.9,Extreme thermal outlier
+OBS-0332,Kepler-442 c,Kepler-442,2016,114210,1.29,R_earth,2.21,229.4,Transit,14.1,Confirmed habitable zone candidate
+OBS-0333,TOI-700 e,TOI-700,2023,27.8098,0.95,R_earth,0.82,273.0,transit,11.2,TESS detection
+OBS-0334,HD 209458 c,HD 209458,2001,3.4981,1.41,R_jupiter,215.3,1470.5,Radial Velocity,,
+OBS-0335,WASP-12 c,WASP-12,2012,1.1205,1.88,R_jupiter,432.5,2590.0,Transit,48.3,Extreme irradiation
+OBS-0336,K2-18 c,K2-18,2017,-8962,2.36,R_earth,5.62,363.0,Transit,17.4,Negative period typo in raw log
+OBS-0337,  TRAPPIST-1 g  ,TRAPPIST-1,2017,12.3524,1.13,R_earth,1.32,199.0,Transit,10.8,
+OBS-0338,HD 189733 c,HD 189733,2008,2210,13.9,R_earth,349.1,1235.0,radial velocity,-4.1,Invalid negative SNR
+OBS-0339,LHS 1140 d,LHS 1140,2021,25012,1.76,R_earth,7.12,223.8,Transit,21.2,
+OBS-0340,Proxima Centauri d,Proxima Centauri,2022,5122,0.81,R_earth,0.26,360.0,Radial Velocity,8.5,
+OBS-0341,Kepler-16 c,Kepler-16,2013,231.50,0.74,R_jupiter,,198.5,TRANSIT,20.1,Circumbinary planet
+OBS-0342,HR 8799 c,HR 8799,2008,69000.0,1.28,R_jupiter,2250.0,1010.0,Imaging,32.5,Direct imaging detection
+OBS-0343,TOI-700 b,TOI-700,2020,9977,1.01,R_earth,1.07,417.0,Transit,16.4,Duplicate observation row
+OBS-0344,55 Cnc b,55 Cnc,1996,14.6516,1.30,R_jupiter,263.9,700.0,Radial Velocity,55.0,
+OBS-0345,Kepler-442 d,Kepler-442,2018,110.90,1.31,R_earth,2.29,235.1,Transit,15.2,Confirmed habitable zone candidate
+OBS-0346,HD 209458 d,HD 209458,2003,3.6012,1.35,R_jupiter,219.0,1420.0,transit,41.2,Hot Jupiter; well studied
+OBS-0347,WASP-12 d,WASP-12,2015,1.0501,1.94,R_jupiter,455.2,2610.0,Transit,49.7,Extreme irradiation
+OBS-0348,K2-18 d,K2-18,2019,33105,2.58,R_earth,8.45,261.2,Transit,,
+OBS-0349,  LHS 1140 e  ,LHS 1140,2022,24301,1.69,R_earth,6.85,229.1,Radial Velocity,20.8,Confirmed habitable zone candidate
+OBS-0350,HD 189733 d,HD 189733,2010,2198,14.8,R_earth,362.5,1190.0,Transit,31.4,High stellar activity noise
+OBS-0351,Proxima Centauri e,Proxima Centauri,2023,11402,1.09,R_earth,1.21,231.5,Radial Velocity,7.9,
+OBS-0352,Kepler-16 d,Kepler-16,2014,-225.44,0.77,R_jupiter,108.1,201.5,TRANSIT,22.9,Negative period typo in raw log
+OBS-0353,HR 8799 b,HR 8799,2008,167000.0,1.20,R_jupiter,,870.0,imaging,26.3,Direct imaging detection
+OBS-0354,TRAPPIST-1 c,TRAPPIST-1,2016,2.4218,1.10,R_earth,1.31,342.0,Transit,-2.3,Invalid negative SNR
+OBS-0355,55 Cnc d,55 Cnc,2002,4825.0,1.15,R_jupiter,992.0,95.0,Radial Velocity,54.2,
+OBS-0356,Kepler-442 e,Kepler-442,2019,113.85,1.36,R_earth,2.41,230.2,Transit,14.8,Duplicate observation row
+OBS-0357,TOI-700 f,TOI-700,2024,38012,1.17,R_earth,1.79,264.8,transit,10.5,TESS detection
+OBS-0358,HD 209458 e,HD 209458,2005,3410,1.42,R_jupiter,225.4,1460.0,Radial Velocity,40.0,Hot Jupiter; well studied
+OBS-0359,WASP-12 e,WASP-12,2016,1105,1.87,R_jupiter,441.2,2565.0,Transit,50.2,Extreme irradiation
+OBS-0360,K2-18 e,K2-18,2020,31.85,2.59,R_earth,8.51,9320.5,Transit,14.9,Extreme thermal outlier
+OBS-0361,  LHS 1140 f  ,LHS 1140,2023,25180,1.75,R_earth,7.05,221.0,Transit,21.9,
+OBS-0362,HD 189733 e,HD 189733,2012,2280,14.2,R_earth,351.0,1215.0,Radial Velocity,,High stellar activity noise
+OBS-0363,Proxima Centauri f,Proxima Centauri,2024,10.95,1.04,R_earth,1.12,238.0,TRANSIT,9.1,
+OBS-0364,Kepler-16 e,Kepler-16,2016,230.10,0.76,R_jupiter,106.9,199.2,Transit,20.7,Circumbinary planet
+OBS-0365,HR 8799 f,HR 8799,2012,17500.0,1.24,R_jupiter,2180.0,1120.0,Imaging,29.1,Direct imaging detection
+OBS-0366,TRAPPIST-1 d,TRAPPIST-1,2016,4.0496,0.79,R_earth,0.39,288.0,Transit,18.2,Confirmed habitable zone candidate
+OBS-0367,55 Cnc g,55 Cnc,2010,752,1.95,R_earth,,1930.0,radial velocity,62.4,Super-Earth
+OBS-0368,Kepler-442 f,Kepler-442,2020,111.12,1.33,R_earth,2.33,234.8,Transit,16.5,Confirmed habitable zone candidate
+OBS-0369,TOI-700 g,TOI-700,2025,36.89,1.12,R_earth,1.68,270.1,Transit,11.8,TESS detection
+OBS-0370,HD 209458 f,HD 209458,2007,-3589,1.37,R_jupiter,218.5,1435.0,Radial Velocity,41.8,Negative period typo in raw log
+OBS-0371,WASP-12 f,WASP-12,2018,1082,1.92,R_jupiter,450.1,2595.0,transit,52.1,Duplicate observation row
+OBS-0372,K2-18 f,K2-18,2021,33.42,2.64,R_earth,8.79,262.0,Transit,-5.0,Invalid negative SNR
+OBS-0373,  LHS 1140 g  ,LHS 1140,2024,24.51,1.71,R_earth,6.89,227.5,Transit,22.1,
+OBS-0374,HD 189733 f,HD 189733,2014,2175,14.9,R_earth,365.2,1185.0,TRANSIT,30.9,High stellar activity noise
+OBS-0375,Proxima Centauri g,Proxima Centauri,2025,11.31,1.06,R_earth,1.15,232.9,Radial Velocity,8.2,
+OBS-0376,Kepler-16 f,Kepler-16,2018,229.10,0.75,R_jupiter,104.2,201.1,Transit,,Circumbinary planet
+OBS-0377,HR 8799 g,HR 8799,2014,18200.0,1.26,R_jupiter,2240.0,1080.0,Imaging,29.4,Direct imaging detection
+OBS-0378,TRAPPIST-1 e,TRAPPIST-1,2017,6.1010,0.92,R_earth,0.69,251.3,Transit,12.0,Duplicate observation row
+OBS-0379,55 Cnc b,55 Cnc,1996,14.6516,1.30,R_jupiter,,700.0,Radial Velocity,55.0,
+OBS-0380,Kepler-442 g,Kepler-442,2021,115.04,1.38,R_earth,2.39,228.0,transit,13.9,Confirmed habitable zone candidate
+OBS-0381,TOI-700 d,TOI-700,2020,37.4239,1.14,R_earth,1.72,268.5,Transit,9.8,TESS detection
+OBS-0382,HD 209458 g,HD 209458,2009,3475,1.40,R_jupiter,222.1,1458.0,Radial Velocity,40.5,Hot Jupiter; well studied
+OBS-0383,WASP-12 g,WASP-12,2019,1112,1.89,R_jupiter,445.0,2572.0,TRANSIT,49.4,Extreme irradiation
+OBS-0384,K2-18 g,K2-18,2022,32.51,2.57,R_earth,8.40,267.9,Transit,16.2,Sub-Neptune / Hycean candidate
+OBS-0385,  LHS 1140 b  ,LHS 1140,2017,24.7372,1.73,R_earth,6.98,226.0,Radial Velocity,22.4,
+OBS-0386,HD 189733 g,HD 189733,2015,2240,14.4,R_earth,356.8,10150.0,Transit,32.1,Extreme thermal outlier
+OBS-0387,Proxima Centauri b,Proxima Centauri,2016,-11186,1.07,R_earth,1.17,234.0,Radial Velocity,7.6,Negative period typo in raw log
+OBS-0388,Kepler-16 g,Kepler-16,2020,227.30,0.74,R_jupiter,103.5,202.0,Transit,-1.6,Invalid negative SNR
+OBS-0389,HR 8799 e,HR 8799,2010,16425.0,1.25,R_jupiter,2224.0,1150.0,imaging,30.2,Direct imaging detection
+OBS-0390,TRAPPIST-1 h,TRAPPIST-1,2017,18.7679,0.77,R_earth,0.33,173.0,Transit,,
+OBS-0391,55 Cnc e,55 Cnc,2004,0.7365,1.91,R_earth,7.99,1958.0,Transit,65.2,Super-Earth
+OBS-0392,Kepler-442 b,Kepler-442,2015,112305,1.34,R_earth,2.36,233.0,TRANSIT,18.4,Duplicate observation row
+OBS-0393,TOI-700 b,TOI-700,2020,9977,1.01,R_earth,1.07,417.0,Radial Velocity,16.4,TESS detection
+OBS-0394,HD 209458 b,HD 209458,1999,3.5247,1.38,R_jupiter,220.0,1449.0,Transit,42.1,Hot Jupiter; well studied
+OBS-0395,WASP-12 b,WASP-12,2008,1.0914,1.90,R_jupiter,447.0,2580.0,transit,51.0,Extreme irradiation
+OBS-0396,K2-18 b,K2-18,2015,32.9400,2.61,R_earth,,265.0,Transit,15.7,Sub-Neptune / Hycean candidate
+OBS-0397,  LHS 1140 c  ,LHS 1140,2018,3.7779,1.28,R_earth,1.81,438.0,Transit,19.3,TESS detection
+OBS-0398,HD 189733 b,HD 189733,2005,2.2185,14.5,R_earth,358.0,1200.0,Radial Velocity,33.9,High stellar activity noise
+OBS-0399,Proxima Centauri c,Proxima Centauri,2019,1928.0,1.45,R_earth,7.0,39.0,TRANSIT,6.2,High stellar activity noise
+OBS-0400,Kepler-16 b,Kepler-16,2011,228776,0.7538,R_jupiter,105.8,200.0,Transit,21.5,Circumbinary planet
+OBS-0401,HR 8799 d,HR 8799,2008,36500.0,1.21,R_jupiter,2200.0,1050.0,Imaging,28.7,Direct imaging detection
+OBS-0402,TRAPPIST-1 f,TRAPPIST-1,2017,9.2075,1.04,R_earth,1.04,219.0,TRANSIT,13.5,Confirmed habitable zone candidate
+OBS-0403,  55 Cnc f  ,55 Cnc,2007,260.7,2.10,R_earth,45.8,312.0,Radial Velocity,18.9,
+OBS-0404,Kepler-442 c,Kepler-442,2016,114210,1.29,R_earth,,229.4,Transit,14.1,Confirmed habitable zone candidate
+OBS-0405,TOI-700 e,TOI-700,2023,-27.8098,0.95,R_earth,0.82,273.0,transit,11.2,Negative period typo in raw log
+OBS-0406,HD 209458 c,HD 209458,2001,3.4981,1.41,R_jupiter,215.3,1470.5,Radial Velocity,,
+OBS-0407,WASP-12 c,WASP-12,2012,1.1205,1.88,R_jupiter,432.5,2590.0,Transit,-3.8,Invalid negative SNR
+OBS-0408,K2-18 c,K2-18,2017,8962,2.36,R_earth,5.62,363.0,TRANSIT,17.4,High stellar activity noise
+OBS-0409,TRAPPIST-1 g,TRAPPIST-1,2017,12.3524,1.13,R_earth,1.32,199.0,Transit,10.8,Duplicate observation row
+OBS-0410,HD 189733 c,HD 189733,2008,2210,13.9,R_earth,349.1,8740.0,radial velocity,29.6,Extreme thermal outlier
+OBS-0411,LHS 1140 d,LHS 1140,2021,25012,1.76,R_earth,7.12,223.8,Transit,21.2,
+OBS-0412,Proxima Centauri d,Proxima Centauri,2022,5122,0.81,R_earth,0.26,360.0,Radial Velocity,8.5,
+OBS-0413,  Kepler-16 c  ,Kepler-16,2013,231.50,0.74,R_jupiter,102.4,198.5,Transit,20.1,Circumbinary planet
+OBS-0414,HR 8799 c,HR 8799,2008,69000.0,1.28,R_jupiter,2250.0,1010.0,imaging,,Direct imaging detection
+OBS-0415,TOI-700 b,TOI-700,2020,9977,1.01,R_earth,1.07,417.0,Transit,16.4,TESS detection
+OBS-0416,55 Cnc b,55 Cnc,1996,14.6516,1.30,R_jupiter,263.9,700.0,Radial Velocity,55.0,Duplicate observation row
+OBS-0417,Kepler-442 d,Kepler-442,2018,110.90,1.31,R_earth,2.29,235.1,transit,15.2,Confirmed habitable zone candidate
+OBS-0418,HD 209458 d,HD 209458,2003,3.6012,1.35,R_jupiter,219.0,1420.0,Radial Velocity,-1.5,Invalid negative SNR
+OBS-0419,WASP-12 d,WASP-12,2015,-1.0501,1.94,R_jupiter,455.2,2610.0,TRANSIT,49.7,Negative period typo in raw log
+OBS-0420,K2-18 d,K2-18,2019,33105,2.58,R_earth,8.45,261.2,Transit,16.0,Sub-Neptune / Hycean candidate
+OBS-0421,LHS 1140 e,LHS 1140,2022,24301,1.69,R_earth,,229.1,Transit,20.8,Confirmed habitable zone candidate
+OBS-0422,HD 189733 d,HD 189733,2010,2198,14.8,R_earth,362.5,1190.0,Radial Velocity,31.4,High stellar activity noise
+OBS-0423,Proxima Centauri e,Proxima Centauri,2023,11402,1.09,R_earth,1.21,231.5,radial velocity,7.9,
+OBS-0424,Kepler-16 d,Kepler-16,2014,225.44,0.77,R_jupiter,108.1,201.5,Transit,22.9,Circumbinary planet
+OBS-0425,  HR 8799 b  ,HR 8799,2008,167000.0,1.20,R_jupiter,1600.0,9280.4,Imaging,26.3,Extreme thermal outlier
+OBS-0426,TRAPPIST-1 c,TRAPPIST-1,2016,2.4218,1.10,R_earth,1.31,342.0,Transit,21.0,
+OBS-0427,55 Cnc d,55 Cnc,2002,4825.0,1.15,R_jupiter,992.0,95.0,Radial Velocity,,
+OBS-0428,Kepler-442 e,Kepler-442,2019,113.85,1.36,R_earth,2.41,230.2,TRANSIT,14.8,Confirmed habitable zone candidate
+OBS-0429,TOI-700 f,TOI-700,2024,38012,1.17,R_earth,1.79,264.8,Transit,10.5,TESS detection
+OBS-0430,HD 209458 e,HD 209458,2005,3410,1.42,R_jupiter,225.4,1460.0,Radial Velocity,40.0,Duplicate observation row
+OBS-0431,WASP-12 e,WASP-12,2016,1105,1.87,R_jupiter,441.2,2565.0,transit,-4.2,Invalid negative SNR
+OBS-0432,K2-18 e,K2-18,2020,-31.85,2.59,R_earth,8.51,268.4,Transit,14.9,Negative period typo in raw log
+OBS-0433,LHS 1140 f,LHS 1140,2023,25180,1.75,R_earth,7.05,221.0,Transit,21.9,
+OBS-0434,HD 189733 e,HD 189733,2012,2280,14.2,R_earth,351.0,1215.0,Radial Velocity,28.4,High stellar activity noise
+OBS-0435,Proxima Centauri f,Proxima Centauri,2024,10.95,1.04,R_earth,,238.0,Transit,9.1,
+OBS-0436,Kepler-16 e,Kepler-16,2016,230.10,0.76,R_jupiter,106.9,199.2,TRANSIT,20.7,Circumbinary planet
+OBS-0437,  HR 8799 f  ,HR 8799,2012,17500.0,1.24,R_jupiter,2180.0,1120.0,Imaging,29.1,Direct imaging detection
+OBS-0438,TRAPPIST-1 d,TRAPPIST-1,2016,4.0496,0.79,R_earth,0.39,288.0,transit,18.2,Confirmed habitable zone candidate
+OBS-0439,55 Cnc g,55 Cnc,2010,752,1.95,R_earth,8.12,1930.0,Radial Velocity,,Super-Earth
+OBS-0440,Kepler-442 f,Kepler-442,2020,111.12,1.33,R_earth,2.33,234.8,Transit,16.5,Confirmed habitable zone candidate
+OBS-0441,TOI-700 g,TOI-700,2025,36.89,1.12,R_earth,1.68,8490.0,Transit,11.8,Extreme thermal outlier
+OBS-0442,HD 209458 f,HD 209458,2007,3589,1.37,R_jupiter,218.5,1435.0,radial velocity,41.8,Hot Jupiter; well studied
+OBS-0443,WASP-12 f,WASP-12,2018,1082,1.92,R_jupiter,450.1,2595.0,Transit,52.1,Duplicate observation row
+OBS-0444,K2-18 f,K2-18,2021,33.42,2.64,R_earth,8.79,262.0,Transit,-2.1,Invalid negative SNR
+OBS-0445,LHS 1140 g,LHS 1140,2024,24.51,1.71,R_earth,6.89,227.5,TRANSIT,22.1,
+OBS-0446,HD 189733 f,HD 189733,2014,-2175,14.9,R_earth,365.2,1185.0,Radial Velocity,30.9,Negative period typo in raw log
+OBS-0447,Proxima Centauri g,Proxima Centauri,2025,11.31,1.06,R_earth,1.15,232.9,Radial Velocity,8.2,
+OBS-0448,Kepler-16 f,Kepler-16,2018,229.10,0.75,R_jupiter,104.2,201.1,Transit,21.0,Circumbinary planet
+OBS-0449,  HR 8799 g  ,HR 8799,2014,18200.0,1.26,R_jupiter,,1080.0,imaging,29.4,Direct imaging detection
+OBS-0450,TRAPPIST-1 e,TRAPPIST-1,2017,6.1010,0.92,R_earth,0.69,251.3,Transit,12.0,Duplicate observation row
+OBS-0451,55 Cnc b,55 Cnc,1996,14.6516,1.30,R_jupiter,263.9,700.0,Radial Velocity,55.0,
+OBS-0452,Kepler-442 g,Kepler-442,2021,115.04,1.38,R_earth,2.39,228.0,transit,,
+OBS-0453,TOI-700 d,TOI-700,2020,37.4239,1.14,R_earth,1.72,268.5,Transit,9.8,TESS detection
+OBS-0454,HD 209458 g,HD 209458,2009,3475,1.40,R_jupiter,222.1,1458.0,Radial Velocity,40.5,Hot Jupiter; well studied
+OBS-0455,WASP-12 g,WASP-12,2019,1112,1.89,R_jupiter,445.0,2572.0,TRANSIT,49.4,Extreme irradiation
+OBS-0456,K2-18 g,K2-18,2022,32.51,2.57,R_earth,8.40,267.9,Transit,16.2,Sub-Neptune / Hycean candidate
+OBS-0457,LHS 1140 b,LHS 1140,2017,24.7372,1.73,R_earth,6.98,226.0,Radial Velocity,22.4,Duplicate observation row
+OBS-0458,HD 189733 g,HD 189733,2015,2240,14.4,R_earth,356.8,1205.0,Transit,-5.6,Invalid negative SNR
+OBS-0459,Proxima Centauri b,Proxima Centauri,2016,11186,1.07,R_earth,1.17,234.0,Radial Velocity,7.6,
+OBS-0460,Kepler-16 g,Kepler-16,2020,-227.30,0.74,R_jupiter,103.5,202.0,Transit,20.4,Negative period typo in raw log
+OBS-0461,  HR 8799 e  ,HR 8799,2010,16425.0,1.25,R_jupiter,2224.0,10450.0,Imaging,30.2,Extreme thermal outlier
+OBS-0462,TRAPPIST-1 h,TRAPPIST-1,2017,18.7679,0.77,R_earth,0.33,173.0,transit,10.1,
+OBS-0463,55 Cnc e,55 Cnc,2004,0.7365,1.91,R_earth,,1958.0,Transit,65.2,Super-Earth
+OBS-0464,Kepler-442 b,Kepler-442,2015,112305,1.34,R_earth,2.36,233.0,TRANSIT,18.4,Duplicate observation row
+OBS-0465,TOI-700 b,TOI-700,2020,9977,1.01,R_earth,1.07,417.0,Radial Velocity,,
+OBS-0466,HD 209458 b,HD 209458,1999,3.5247,1.38,R_jupiter,220.0,1449.0,Transit,42.1,Hot Jupiter; well studied
+OBS-0467,WASP-12 b,WASP-12,2008,1.0914,1.90,R_jupiter,447.0,2580.0,Transit,51.0,Extreme irradiation
+OBS-0468,K2-18 b,K2-18,2015,32.9400,2.61,R_earth,8.63,265.0,transit,15.7,Sub-Neptune / Hycean candidate
+OBS-0469,LHS 1140 c,LHS 1140,2018,3.7779,1.28,R_earth,1.81,438.0,Transit,19.3,TESS detection
+OBS-0470,HD 189733 b,HD 189733,2005,2.2185,14.5,R_earth,358.0,1200.0,Radial Velocity,33.9,High stellar activity noise
+OBS-0471,Proxima Centauri c,Proxima Centauri,2019,1928.0,1.45,R_earth,7.0,39.0,Transit,-2.9,Invalid negative SNR
+OBS-0472,Kepler-16 b,Kepler-16,2011,228776,0.7538,R_jupiter,105.8,200.0,TRANSIT,21.5,Circumbinary planet
+OBS-0473,  HR 8799 d  ,HR 8799,2008,36500.0,1.21,R_jupiter,2200.0,1050.0,imaging,28.7,Direct imaging detection
+OBS-0474,TRAPPIST-1 f,TRAPPIST-1,2017,-9.2075,1.04,R_earth,1.04,219.0,Transit,13.5,Negative period typo in raw log
+OBS-0475,55 Cnc f,55 Cnc,2007,260.7,2.10,R_earth,45.8,312.0,Radial Velocity,18.9,
+OBS-0476,Kepler-442 c,Kepler-442,2016,114210,1.29,R_earth,,229.4,Transit,14.1,Confirmed habitable zone candidate
+OBS-0477,TOI-700 e,TOI-700,2023,27.8098,0.95,R_earth,0.82,273.0,transit,11.2,TESS detection
+OBS-0478,HD 209458 c,HD 209458,2001,3.4981,1.41,R_jupiter,215.3,1470.5,Radial Velocity,,
+OBS-0479,WASP-12 c,WASP-12,2012,1.1205,1.88,R_jupiter,432.5,2590.0,Transit,48.3,Extreme irradiation
+OBS-0480,K2-18 c,K2-18,2017,8962,2.36,R_earth,5.62,7980.2,TRANSIT,17.4,Extreme thermal outlier
+OBS-0481,TRAPPIST-1 g,TRAPPIST-1,2017,12.3524,1.13,R_earth,1.32,199.0,Transit,10.8,Duplicate observation row
+OBS-0482,HD 189733 c,HD 189733,2008,2210,13.9,R_earth,349.1,1235.0,radial velocity,29.6,High stellar activity noise
+OBS-0483,LHS 1140 d,LHS 1140,2021,25012,1.76,R_earth,7.12,223.8,Transit,21.2,
+OBS-0484,Proxima Centauri d,Proxima Centauri,2022,5122,0.81,R_earth,0.26,360.0,Radial Velocity,-1.3,Invalid negative SNR
+OBS-0485,  Kepler-16 c  ,Kepler-16,2013,231.50,0.74,R_jupiter,102.4,198.5,Transit,20.1,Circumbinary planet
+OBS-0486,HR 8799 c,HR 8799,2008,69000.0,1.28,R_jupiter,2250.0,1010.0,Imaging,32.5,Direct imaging detection
+OBS-0487,TOI-700 b,TOI-700,2020,9977,1.01,R_earth,1.07,417.0,transit,16.4,TESS detection
+OBS-0488,55 Cnc b,55 Cnc,1996,14.6516,1.30,R_jupiter,263.9,700.0,Radial Velocity,55.0,Duplicate observation row
+OBS-0489,Kepler-442 d,Kepler-442,2018,110.90,1.31,R_earth,,235.1,Transit,15.2,Confirmed habitable zone candidate
+OBS-0490,HD 209458 d,HD 209458,2003,3.6012,1.35,R_jupiter,219.0,1420.0,TRANSIT,41.2,Hot Jupiter; well studied
+OBS-0491,WASP-12 d,WASP-12,2015,-1.0501,1.94,R_jupiter,455.2,2610.0,Transit,49.7,Negative period typo in raw log
+OBS-0492,K2-18 d,K2-18,2019,33105,2.58,R_earth,8.45,261.2,Transit,,
+OBS-0493,LHS 1140 e,LHS 1140,2022,24301,1.69,R_earth,6.85,229.1,radial velocity,20.8,Confirmed habitable zone candidate
+OBS-0494,HD 189733 d,HD 189733,2010,2198,14.8,R_earth,362.5,1190.0,Transit,31.4,High stellar activity noise
+OBS-0495,Proxima Centauri e,Proxima Centauri,2023,11402,1.09,R_earth,1.21,231.5,Radial Velocity,7.9,
+OBS-0496,Kepler-16 d,Kepler-16,2014,225.44,0.77,R_jupiter,108.1,201.5,Transit,-3.1,Invalid negative SNR
+OBS-0497,  HR 8799 b  ,HR 8799,2008,167000.0,1.20,R_jupiter,1600.0,870.0,imaging,26.3,Direct imaging detection
+OBS-0498,TRAPPIST-1 c,TRAPPIST-1,2016,2.4218,1.10,R_earth,1.31,9110.0,TRANSIT,21.0,Extreme thermal outlier
+OBS-0499,55 Cnc d,55 Cnc,2002,4825.0,1.15,R_jupiter,992.0,95.0,Radial Velocity,54.2,
+OBS-0500,Kepler-442 e,Kepler-442,2019,113.85,1.36,R_earth,2.41,230.2,Transit,14.8,Confirmed habitable zone candidate
+OBS-0501,TOI-700 f,TOI-700,2024,38012,1.17,r_earth,1.79,264.8,Transit,10.5,TESS detection
+OBS-0502,HD 209458 e,HD 209458,2099,3410,1.42,R_jupiter,225.4,1460.0,Radial Velocity,40.0,Future year typo
+OBS-0503,WASP-12 e,WASP-12,2016,1105,1.87,R_JUP,441.2,2565.0,Transit,50.2,Extreme irradiation
+OBS-0504,K2-18 e,K2-18,2020,31.85,2.59,R_earth,N/A,268.4,Transit,14.9,String null in mass
+OBS-0505,LHS 1140 f,LHS 1140,2023,0.0,1.75,R_earth,7.05,221.0,TRANSIT,21.9,Zero orbital period
+OBS-0506,HD 189733 e,,2012,2280,14.2,R_earth,351.0,1215.0,Radial Velocity,28.4,Missing host star
+OBS-0507,Proxima Centauri f,Proxima Centauri,2024,10.95,1.04,R_earth,1.12,-50.0,Transit,9.1,Impossible negative temp in Kelvin
+OBS-0508,Kepler-16 e,Kepler-16,2016,230.10,83700,km,106.9,199.2,Transit,20.7,Radius reported in km
+OBS-0509,HR 8799 f,HR 8799,2012,17500.0,1.24,R_jupiter,2180.0,1120.0,,29.1,Missing detection method
+OBS-0510,TRAPPIST-1_d,TRAPPIST-1,2016,4.0496,0.79,R_earth,0.39,288.0,transit,18.2,Underscore in planet name
+OBS-0511,55 Cnc g,55 Cnc,2010,TBD,1.95,R_earth,8.12,1930.0,Radial Velocity,62.4,Text in numeric period
+OBS-0512,Kepler-442 f,Kepler-442,2020,111.12,1.33,R_earth,2.33,234.8,Transit,unknown,Text in SNR column
+OBS-0513,TOI-700 g,TOI-700,1890,36.89,1.12,R_earth,1.68,270.1,Transit,11.8,Year before exoplanet era
+OBS-0514,HD 209458 f,HD 209458,2007,3589,0.14,R_sun,218.5,1435.0,radial velocity,41.8,Radius in solar radii
+OBS-0515,WASP-12 f,WASP-12,2018,1082,1.92,R_jupiter,0.0,2595.0,Transit,52.1,Zero mass error
+OBS-0516,K2-18 f,K2-18,2021,33.42,2.64,R_earth,8.79,0.0,Transit,15.3,Zero equilibrium temp
+OBS-0517,LHS 1140 g,LHS 1140,2024,24.51,1.71,R_earth,6.89,227.5,MICROLENSING,22.1,New unmapped method variant
+OBS-0518,HD 189733 f,HD 189733,2014,2175,14.9,R_earth,365.2,1185.0,Radial Velocity,30.9,"Note with, extra comma"
+OBS-0519,Proxima Centauri g,Proxima Centauri,2025,11.31,-1.06,R_earth,1.15,232.9,Transit,8.2,Negative radius value
+OBS-0520,Kepler-16 f,Kepler-16,2018,229.10,0.75,R_jupiter,-104.2,201.1,Transit,21.0,Negative mass error
+OBS-0521,HR 8799 g,HR 8799,2014,18200.0,1.26,R_jupiter,2240.0,1080.0,Imaging,999.9,Sentinel outlier SNR
+OBS-0522,TRAPPIST-1 e,TRAPPIST-1,2017,6.1010,0.92,R_earth,0.69,251.3,Transit,12.0,Duplicate observation row
+OBS-0523,55 Cnc b,55 Cnc,1996,14.6516,1.30,R_JUP,263.9,700.0,Radial  Velocity,55.0,Double space in method
+OBS-0524,Kepler-442 g,Kepler-442,2021,115.04,1.38,R_earth,2.39,228.0,Transit,13.9,NULL
+OBS-0525,  TOI-700 d,TOI-700,2020,37.4239,1.14,r_earth,1.72,268.5,transit,err,Corrupted telemetry string
+OBS-0526,HD 209458 g,HD 209458,2009,3475,1.40,R_jupiter,222.1,1458.0,Radial Velocity,40.5,"Hot Jupiter; ""quoted"""
+OBS-0527,WASP-12 g,WASP-12,2019,1112,1.89,R_jupiter,445.0,2572.0,TRANSIT,49.4,Extreme irradiation
+OBS-0528,K2-18 g,K2-18,2022,32.51,0.0,R_earth,8.40,267.9,Transit,16.2,Zero radius value
+OBS-0529,LHS 1140 b,LHS 1140,2017,24.7372,1.73,R_earth,6.98,226.0,Transit,22.4,Confirmed habitable zone candidate
+OBS-0530,HD 189733 g,,2015,2240,14.4,R_earth,356.8,1205.0,Radial Velocity,32.1,Missing host star
+OBS-0531,Proxima Centauri b,Proxima Centauri,2016,11186,1.07,R_earth,1.17,234.0,Radial Velocity,7.6,
+OBS-0532,Kepler-16 g,Kepler-16,2020,227.30,0.74,R_jupiter,103.5,202.0,Transit,20.4,Circumbinary planet
+OBS-0533,HR 8799 e,HR 8799,2010,16425.0,1.25,R_jupiter,2224.0,1150.0,Direct Imaging,30.2,Long method label
+OBS-0534,TRAPPIST-1 h,TRAPPIST-1,2017,18.7679,4900,km,0.33,173.0,Transit,10.1,Radius reported in km
+OBS-0535,55 Cnc e,55 Cnc,2004,0.7365,1.91,R_earth,7.99,1958.0,Transit,65.2,Super-Earth
+OBS-0536,Kepler-442 b,Kepler-442,2050,112305,1.34,R_earth,2.36,233.0,Transit,18.4,Future year typo
+OBS-0537,TOI-700 b,TOI-700,2020,9977,1.01,R_earth,1.07,417.0,Transit,16.4,TESS detection
+OBS-0538,HD 209458 b,HD 209458,1999,3.5247,1.38,R_jupiter,N/A,1449.0,Radial Velocity,42.1,Hot Jupiter; well studied
+OBS-0539,WASP-12 b,WASP-12,2008,1.0914,1.90,R_jupiter,447.0,-120.5,Transit,51.0,Impossible negative temp in Kelvin
+OBS-0540,K2-18 b,K2-18,2015,32.9400,2.61,R_earth,8.63,265.0,Transit,15.7,Sub-Neptune / Hycean candidate
+OBS-0541,LHS 1140 c,LHS 1140,2018,3.7779,1.28,R_earth,1.81,438.0,,19.3,Missing detection method
+OBS-0542,HD 189733 b,HD 189733,2005,2.2185,14.5,R_earth,358.0,1200.0,Radial Velocity,33.9,High stellar activity noise
+OBS-0543,Proxima Centauri c,Proxima Centauri,2019,1928.0,1.45,R_earth,7.0,39.0,radial velocity,6.2,
+OBS-0544,Kepler-16 b,Kepler-16,2011,228776,0.7538,R_jupiter,105.8,200.0,Transit,21.5,Circumbinary planet
+OBS-0545,HR 8799 d,HR 8799,2008,36500.0,1.21,R_jupiter,2200.0,1050.0,Imaging,999.9,Sentinel outlier SNR
+OBS-0546,TRAPPIST-1 f,TRAPPIST-1,2017,9.2075,1.04,R_earth,1.04,219.0,TRANSIT,13.5,Confirmed habitable zone candidate
+OBS-0547,55 Cnc f,55 Cnc,2007,260.7,2.10,r_earth,45.8,312.0,Radial Velocity,18.9,
+OBS-0548,Kepler-442 c,Kepler-442,2016,114210,1.29,R_earth,2.21,229.4,Transit,14.1,Confirmed habitable zone candidate
+OBS-0549,TOI-700 e,TOI-700,2023,0.0,0.95,R_earth,0.82,273.0,Transit,11.2,Zero orbital period
+OBS-0550,HD 209458 c,HD 209458,2001,3.4981,1.41,R_jupiter,215.3,1470.5,Radial Velocity,39.8,Hot Jupiter; well studied
+OBS-0551,WASP-12 c,WASP-12,2012,1.1205,1.88,R_JUP,432.5,2590.0,Transit,48.3,Extreme irradiation
+OBS-0552,K2-18 c,K2-18,2017,8962,2.36,R_earth,5.62,363.0,Transit,17.4,High stellar activity noise
+OBS-0553,TRAPPIST-1 g,TRAPPIST-1,2017,12.3524,1.13,R_earth,1.32,199.0,Transit,10.8,
+OBS-0554,HD 189733 c,HD 189733,2008,2210,13.9,R_earth,349.1,1235.0,Radial Velocity,29.6,High stellar activity noise
+OBS-0555,LHS 1140 d,LHS 1140,2021,25012,1.76,R_earth,7.12,223.8,Transit,unknown,Text in SNR column
+OBS-0556,Proxima Centauri d,Proxima Centauri,2022,5122,0.81,R_earth,-0.26,360.0,Radial Velocity,8.5,Negative mass error
+OBS-0557,Kepler-16 c,Kepler-16,2013,231.50,0.08,R_sun,102.4,198.5,Transit,20.1,Radius in solar radii
+OBS-0558,HR 8799 c,HR 8799,2008,69000.0,1.28,R_jupiter,2250.0,1010.0,Direct Imaging,32.5,Long method label
+OBS-0559,TOI-700 b,TOI-700,2020,9977,1.01,R_earth,1.07,417.0,Transit,16.4,Duplicate observation row
+OBS-0560,55 Cnc b,55 Cnc,1996,14.6516,1.30,R_jupiter,263.9,700.0,Radial  Velocity,55.0,Double space in method
+OBS-0561,Kepler-442 d,Kepler-442,2018,110.90,1.31,R_earth,2.29,235.1,Transit,15.2,Confirmed habitable zone candidate
+OBS-0562,HD 209458 d,HD 209458,2003,3.6012,1.35,R_jupiter,219.0,1420.0,Radial Velocity,41.2,Hot Jupiter; well studied
+OBS-0563,WASP-12 d,WASP-12,2015,1.0501,1.94,R_jupiter,455.2,2610.0,TRANSIT,49.7,Extreme irradiation
+OBS-0564,K2-18 d,K2-18,2019,33105,-2.58,R_earth,8.45,261.2,Transit,16.0,Negative radius value
+OBS-0565,LHS 1140 e,LHS 1140,2022,24301,1.69,R_earth,6.85,229.1,Transit,20.8,Confirmed habitable zone candidate
+OBS-0566,HD 189733 d,HD 189733,2010,2198,14.8,R_earth,362.5,1190.0,Radial Velocity,31.4,High stellar activity noise
+OBS-0567,Proxima Centauri e,,2023,11402,1.09,R_earth,1.21,231.5,Radial Velocity,7.9,Missing host star
+OBS-0568,Kepler-16 d,Kepler-16,2014,225.44,0.77,R_jupiter,108.1,201.5,Transit,22.9,Circumbinary planet
+OBS-0569,HR 8799 b,HR 8799,2008,167000.0,1.20,R_jupiter,1600.0,870.0,Imaging,26.3,Direct imaging detection
+OBS-0570,TRAPPIST-1_c,TRAPPIST-1,2016,2.4218,1.10,R_earth,1.31,342.0,Transit,21.0,Underscore in planet name
+OBS-0571,55 Cnc d,55 Cnc,2002,TBD,1.15,R_jupiter,992.0,95.0,Radial Velocity,54.2,Text in numeric period
+OBS-0572,Kepler-442 e,Kepler-442,2019,113.85,1.36,R_earth,2.41,230.2,Transit,14.8,Confirmed habitable zone candidate
+OBS-0573,TOI-700 f,TOI-700,2024,38012,1.17,R_earth,1.79,264.8,Transit,10.5,TESS detection
+OBS-0574,HD 209458 e,HD 209458,2005,3410,1.42,R_jupiter,225.4,1460.0,Radial Velocity,40.0,Hot Jupiter; well studied
+OBS-0575,WASP-12 e,WASP-12,2016,1105,1.87,R_jupiter,441.2,0.0,Transit,50.2,Zero equilibrium temp
+OBS-0576,K2-18 e,K2-18,2020,31.85,2.59,R_earth,8.51,268.4,Transit,14.9,
+OBS-0577,LHS 1140 f,LHS 1140,2023,25180,1.75,R_earth,7.05,221.0,Transit,21.9,
+OBS-0578,HD 189733 e,HD 189733,2012,2280,14.2,R_earth,351.0,1215.0,MICROLENSING,28.4,New unmapped method variant
+OBS-0579,Proxima Centauri f,Proxima Centauri,2024,10.95,1.04,R_earth,1.12,238.0,Transit,9.1,
+OBS-0580,Kepler-16 e,Kepler-16,2016,230.10,0.76,R_jupiter,106.9,199.2,Transit,20.7,Circumbinary planet
+OBS-0581,HR 8799 f,HR 8799,2012,17500.0,1.24,R_jupiter,2180.0,1120.0,Imaging,err,Corrupted telemetry string
+OBS-0582,TRAPPIST-1 d,TRAPPIST-1,2016,4.0496,0.79,R_earth,0.39,288.0,Transit,18.2,Confirmed habitable zone candidate
+OBS-0583,55 Cnc g,55 Cnc,2010,752,1.95,R_earth,0.0,1930.0,Radial Velocity,62.4,Zero mass error
+OBS-0584,Kepler-442 f,Kepler-442,2020,111.12,8470,km,2.33,234.8,Transit,16.5,Radius reported in km
+OBS-0585,TOI-700 g,TOI-700,2025,36.89,1.12,R_earth,1.68,270.1,,11.8,Missing detection method
+OBS-0586,HD 209458 f,HD 209458,2007,3589,1.37,R_jupiter,218.5,1435.0,radial velocity,41.8,Hot Jupiter; well studied
+OBS-0587,WASP-12 f,WASP-12,2018,1082,1.92,R_jupiter,450.1,2595.0,Transit,52.1,Extreme irradiation
+OBS-0588,K2-18 f,K2-18,2021,33.42,2.64,r_earth,8.79,262.0,Transit,15.3,Sub-Neptune / Hycean candidate
+OBS-0589,LHS 1140 g,LHS 1140,2024,24.51,1.71,R_earth,6.89,227.5,Transit,22.1,
+OBS-0590,HD 189733 f,HD 189733,2014,2175,14.9,R_earth,365.2,1185.0,Radial Velocity,30.9,NULL
+OBS-0591,Proxima Centauri g,Proxima Centauri,2025,11.31,0.0,R_earth,1.15,232.9,Transit,8.2,Zero radius value
+OBS-0592,Kepler-16 f,Kepler-16,1850,229.10,0.75,R_jupiter,104.2,201.1,Transit,21.0,Year before exoplanet era
+OBS-0593,HR 8799 g,HR 8799,2014,18200.0,1.26,R_jupiter,2240.0,1080.0,Imaging,29.4,Direct imaging detection
+OBS-0594,TRAPPIST-1 e,TRAPPIST-1,2017,6.1010,0.92,R_earth,0.69,251.3,Transit,12.0,Duplicate observation row
+OBS-0595,55 Cnc b,55 Cnc,1996,14.6516,1.30,R_jupiter,263.9,700.0,Radial Velocity,55.0,
+OBS-0596,Kepler-442 g,Kepler-442,2021,115.04,1.38,R_earth,2.39,-15.0,Transit,13.9,Impossible negative temp in Kelvin
+OBS-0597,TOI-700 d,TOI-700,2020,37.4239,1.14,R_earth,N/A,268.5,transit,9.8,TESS detection
+OBS-0598,HD 209458 g,HD 209458,2009,3475,1.40,R_JUP,222.1,1458.0,Radial Velocity,40.5,Hot Jupiter; well studied
+OBS-0599,WASP-12 g,WASP-12,2019,1112,1.89,R_jupiter,445.0,2572.0,TRANSIT,49.4,Extreme irradiation
+OBS-0600,K2-18 g,K2-18,2022,32.51,2.57,R_earth,8.40,267.9,Transit,16.2,Sub-Neptune / Hycean candidate
+OBS-0601,LHS 1140 b,LHS 1140,2017,24.7372,1.73,r_earth,6.98,226.0,Transit,22.4,Confirmed habitable zone candidate
+OBS-0602,HD 189733 g,HD 189733,2098,2240,14.4,R_earth,356.8,1205.0,Radial Velocity,32.1,Future year typo
+OBS-0603,Proxima Centauri b,Proxima Centauri,2016,11186,1.07,R_earth,N/A,234.0,Radial Velocity,7.6,String null in mass
+OBS-0604,Kepler-16 g,Kepler-16,2020,0.0,0.74,R_jupiter,103.5,202.0,TRANSIT,20.4,Zero orbital period
+OBS-0605,HR 8799 e,,2010,16425.0,1.25,R_jupiter,2224.0,1150.0,Imaging,30.2,Missing host star
+OBS-0606,TRAPPIST-1_h,TRAPPIST-1,2017,18.7679,0.77,R_earth,0.33,-40.0,Transit,10.1,Impossible negative temp in Kelvin
+OBS-0607,55 Cnc e,55 Cnc,2004,0.7365,12170,km,7.99,1958.0,Transit,65.2,Radius reported in km
+OBS-0608,Kepler-442 b,Kepler-442,2015,112305,1.34,R_earth,2.36,233.0,,18.4,Missing detection method
+OBS-0609,TOI-700 b,TOI-700,2020,TBD,1.01,R_earth,1.07,417.0,transit,16.4,Text in numeric period
+OBS-0610,HD 209458 b,HD 209458,1999,3.5247,1.38,R_JUP,220.0,1449.0,Radial Velocity,unknown,Text in SNR column
+OBS-0611,WASP-12 b,WASP-12,1888,1.0914,1.90,R_jupiter,447.0,2580.0,Transit,51.0,Year before exoplanet era
+OBS-0612,K2-18 b,K2-18,2015,32.9400,24,R_sun,8.63,265.0,Transit,15.7,Radius in solar radii
+OBS-0613,LHS 1140 c,LHS 1140,2018,3.7779,1.28,R_earth,0.0,438.0,Transit,19.3,Zero mass error
+OBS-0614,HD 189733 b,HD 189733,2005,2.2185,14.5,R_earth,358.0,0.0,Radial Velocity,33.9,Zero equilibrium temp
+OBS-0615,Proxima Centauri c,Proxima Centauri,2019,1928.0,1.45,R_earth,7.0,39.0,MICROLENSING,6.2,New unmapped method variant
+OBS-0616,Kepler-16 b,Kepler-16,2011,228776,0.7538,R_jupiter,105.8,200.0,Transit,21.5,"Note with, extra comma"
+OBS-0617,HR 8799 d,HR 8799,2008,36500.0,-1.21,R_jupiter,2200.0,1050.0,Imaging,28.7,Negative radius value
+OBS-0618,TRAPPIST-1 f,TRAPPIST-1,2017,9.2075,1.04,R_earth,-1.04,219.0,Transit,13.5,Negative mass error
+OBS-0619,55 Cnc f,55 Cnc,2007,260.7,2.10,R_earth,45.8,312.0,Radial Velocity,999.9,Sentinel outlier SNR
+OBS-0620,Kepler-442 c,Kepler-442,2016,114210,1.29,R_earth,2.21,229.4,Transit,14.1,Duplicate observation row
+OBS-0621,TOI-700 e,TOI-700,2023,27.8098,0.95,r_earth,0.82,273.0,Radial  Velocity,11.2,Double space in method
+OBS-0622,HD 209458 c,HD 209458,2001,3.4981,1.41,R_jupiter,215.3,1470.5,Radial Velocity,39.8,NULL
+OBS-0623,  WASP-12 c,WASP-12,2012,1.1205,1.88,R_JUP,432.5,2590.0,transit,err,Corrupted telemetry string
+OBS-0624,K2-18 c,K2-18,2017,8962,2.36,R_earth,5.62,363.0,Transit,17.4,"Sub-Neptune; ""quoted"""
+OBS-0625,TRAPPIST-1 g,TRAPPIST-1,2017,12.3524,0.0,R_earth,1.32,199.0,Transit,10.8,Zero radius value
+OBS-0626,HD 189733 c,HD 189733,2008,2210,13.9,R_earth,349.1,1235.0,Radial Velocity,29.6,High stellar activity noise
+OBS-0627,LHS 1140 d,,2021,25012,1.76,R_earth,7.12,223.8,Transit,21.2,Missing host star
+OBS-0628,Proxima Centauri d,Proxima Centauri,2022,5122,0.81,R_earth,0.26,360.0,Radial Velocity,8.5,
+OBS-0629,Kepler-16 c,Kepler-16,2013,231.50,0.74,R_jupiter,102.4,198.5,Direct Imaging,20.1,Long method label
+OBS-0630,HR 8799 c,HR 8799,2008,69000.0,91500,km,2250.0,1010.0,Imaging,32.5,Radius reported in km
+OBS-0631,TOI-700 b,TOI-700,2020,9977,1.01,R_earth,1.07,417.0,Transit,16.4,TESS detection
+OBS-0632,55 Cnc b,55 Cnc,2077,14.6516,1.30,R_jupiter,263.9,700.0,Radial Velocity,55.0,Future year typo
+OBS-0633,Kepler-442 d,Kepler-442,2018,110.90,1.31,R_earth,N/A,235.1,Transit,15.2,String null in mass
+OBS-0634,HD 209458 d,HD 209458,2003,3.6012,1.35,R_jupiter,219.0,-85.0,Radial Velocity,41.2,Impossible negative temp in Kelvin
+OBS-0635,WASP-12 d,WASP-12,2015,1.0501,1.94,R_jupiter,455.2,2610.0,,49.7,Missing detection method
+OBS-0636,K2-18 d,K2-18,2019,33105,2.58,R_earth,8.45,261.2,TRANSIT,16.0,Sub-Neptune / Hycean candidate
+OBS-0637,LHS 1140 e,LHS 1140,2022,24301,1.69,r_earth,6.85,229.1,Transit,999.9,Sentinel outlier SNR
+OBS-0638,HD 189733 d,HD 189733,2010,0.0,14.8,R_earth,362.5,1190.0,Radial Velocity,31.4,Zero orbital period
+OBS-0639,Proxima Centauri e,Proxima Centauri,2023,11402,1.09,R_earth,1.21,231.5,radial velocity,7.9,
+OBS-0640,Kepler-16 d,Kepler-16,2014,225.44,0.77,R_JUP,108.1,201.5,Transit,22.9,Circumbinary planet
+OBS-0641,HR 8799 b,HR 8799,2008,167000.0,1.20,R_jupiter,1600.0,870.0,Imaging,unknown,Text in SNR column
+OBS-0642,TRAPPIST-1 c,TRAPPIST-1,2016,2.4218,1.10,R_earth,-1.31,342.0,Transit,21.0,Negative mass error
+OBS-0643,55 Cnc d,55 Cnc,2002,4825.0,0.12,R_sun,992.0,95.0,Radial Velocity,54.2,Radius in solar radii
+OBS-0644,Kepler-442 e,Kepler-442,2019,113.85,1.36,R_earth,2.41,230.2,Direct Imaging,14.8,Long method label
+OBS-0645,TOI-700 f,TOI-700,2024,38012,1.17,R_earth,1.79,264.8,Transit,10.5,Duplicate observation row
+OBS-0646,HD 209458 e,HD 209458,2005,3410,1.42,R_jupiter,225.4,1460.0,Radial  Velocity,40.0,Double space in method
+OBS-0647,WASP-12 e,WASP-12,2016,1105,1.87,R_jupiter,441.2,2565.0,Transit,50.2,Extreme irradiation
+OBS-0648,K2-18 e,K2-18,2020,31.85,-2.59,R_earth,8.51,268.4,Transit,14.9,Negative radius value
+OBS-0649,LHS 1140 f,,2023,25180,1.75,R_earth,7.05,221.0,Transit,21.9,Missing host star
+OBS-0650,HD 189733 e,HD 189733,2012,2280,14.2,R_earth,351.0,1215.0,Radial Velocity,28.4,High stellar activity noise
+OBS-0651,Proxima Centauri_f,Proxima Centauri,2024,10.95,1.04,R_earth,1.12,238.0,Transit,9.1,Underscore in planet name
+OBS-0652,Kepler-16 e,Kepler-16,2016,TBD,0.76,R_jupiter,106.9,199.2,Transit,20.7,Text in numeric period
+OBS-0653,HR 8799 f,HR 8799,2012,17500.0,1.24,R_jupiter,2180.0,0.0,Imaging,29.1,Zero equilibrium temp
+OBS-0654,TRAPPIST-1 d,TRAPPIST-1,2016,4.0496,0.79,r_earth,0.39,288.0,MICROLENSING,18.2,New unmapped method variant
+OBS-0655,55 Cnc g,55 Cnc,2010,752,1.95,R_earth,8.12,1930.0,Radial Velocity,err,Corrupted telemetry string
+OBS-0656,Kepler-442 f,Kepler-442,2020,111.12,1.33,R_earth,0.0,234.8,Transit,16.5,Zero mass error
+OBS-0657,TOI-700 g,TOI-700,2025,36.89,7130,km,1.68,270.1,Transit,11.8,Radius reported in km
+OBS-0658,HD 209458 f,HD 209458,2007,3589,1.37,R_jupiter,218.5,1435.0,,41.8,Missing detection method
+OBS-0659,WASP-12 f,WASP-12,2018,1082,1.92,R_JUP,450.1,2595.0,TRANSIT,52.1,Extreme irradiation
+OBS-0660,K2-18 f,K2-18,2021,33.42,2.64,R_earth,8.79,262.0,Transit,15.3,NULL
+OBS-0661,LHS 1140 g,LHS 1140,2024,24.51,0.0,R_earth,6.89,227.5,Transit,22.1,Zero radius value
+OBS-0662,HD 189733 f,HD 189733,1875,2175,14.9,R_earth,365.2,1185.0,Radial Velocity,30.9,Year before exoplanet era
+OBS-0663,Proxima Centauri g,Proxima Centauri,2025,11.31,1.06,R_earth,1.15,232.9,Radial Velocity,8.2,
+OBS-0664,Kepler-16 f,Kepler-16,2018,229.10,0.75,R_jupiter,104.2,201.1,Transit,21.0,Duplicate observation row
+OBS-0665,HR 8799 g,HR 8799,2014,18200.0,1.26,R_jupiter,2240.0,-20.0,Imaging,29.4,Impossible negative temp in Kelvin
+OBS-0666,TRAPPIST-1 e,TRAPPIST-1,2017,6.1010,0.92,R_earth,N/A,251.3,transit,12.0,String null in mass
+OBS-0667,55 Cnc b,55 Cnc,1996,14.6516,1.30,R_jupiter,263.9,700.0,Radial Velocity,55.0,
+OBS-0668,Kepler-442 g,Kepler-442,2021,115.04,1.38,R_earth,2.39,228.0,Transit,13.9,Confirmed habitable zone candidate
+OBS-0669,TOI-700 d,TOI-700,2020,37.4239,1.14,R_earth,1.72,268.5,Transit,9.8,TESS detection
+OBS-0670,HD 209458 g,HD 209458,2009,3475,1.40,R_jupiter,222.1,1458.0,Radial Velocity,40.5,Hot Jupiter; well studied
+OBS-0671,WASP-12 g,WASP-12,2019,1112,1.89,R_jupiter,445.0,2572.0,Transit,49.4,Extreme irradiation
+OBS-0672,K2-18 g,K2-18,2022,32.51,2.57,R_earth,8.40,267.9,Transit,16.2,Sub-Neptune / Hycean candidate
+OBS-0673,LHS 1140 b,LHS 1140,2017,24.7372,1.73,r_earth,6.98,226.0,Transit,22.4,
+OBS-0674,HD 189733 g,HD 189733,2015,2240,14.4,R_earth,356.8,1205.0,Radial Velocity,32.1,High stellar activity noise
+OBS-0675,Proxima Centauri b,Proxima Centauri,2016,11186,1.07,R_earth,1.17,234.0,Radial Velocity,7.6,
+OBS-0676,Kepler-16 g,Kepler-16,2020,227.30,0.74,R_jupiter,103.5,202.0,Transit,20.4,Circumbinary planet
+OBS-0677,HR 8799 e,HR 8799,2010,16425.0,1.25,R_jupiter,2224.0,1150.0,Imaging,30.2,Direct imaging detection
+OBS-0678,TRAPPIST-1 h,TRAPPIST-1,2017,18.7679,0.77,R_earth,0.33,173.0,Transit,10.1,
+OBS-0679,55 Cnc e,55 Cnc,2004,0.7365,1.91,R_earth,7.99,1958.0,Transit,65.2,Super-Earth
+OBS-0680,Kepler-442 b,Kepler-442,2015,112305,1.34,R_earth,2.36,233.0,Transit,18.4,Confirmed habitable zone candidate
+OBS-0681,TOI-700 b,TOI-700,2020,9977,1.01,R_earth,1.07,417.0,Transit,16.4,TESS detection
+OBS-0682,HD 209458 b,HD 209458,1999,3.5247,1.38,R_jupiter,220.0,1449.0,Radial Velocity,42.1,Hot Jupiter; well studied
+OBS-0683,WASP-12 b,WASP-12,2008,1.0914,1.90,R_jupiter,447.0,2580.0,Transit,51.0,Extreme irradiation
+OBS-0684,K2-18 b,K2-18,2015,32.9400,2.61,R_earth,8.63,265.0,Transit,15.7,Sub-Neptune / Hycean candidate
+OBS-0685,LHS 1140 c,LHS 1140,2018,3.7779,1.28,R_earth,1.81,438.0,Transit,19.3,TESS detection
+OBS-0686,HD 189733 b,HD 189733,2005,2.2185,14.5,R_earth,358.0,1200.0,Radial Velocity,33.9,High stellar activity noise
+OBS-0687,Proxima Centauri c,Proxima Centauri,2019,1928.0,1.45,R_earth,7.0,39.0,Radial Velocity,6.2,
+OBS-0688,Kepler-16 b,Kepler-16,2011,228776,0.7538,R_jupiter,105.8,200.0,Transit,21.5,Circumbinary planet
+OBS-0689,HR 8799 d,HR 8799,2008,36500.0,1.21,R_jupiter,2200.0,1050.0,Imaging,28.7,Direct imaging detection
+OBS-0690,TRAPPIST-1 f,TRAPPIST-1,2017,9.2075,1.04,R_earth,1.04,219.0,Transit,13.5,Confirmed habitable zone candidate
+OBS-0691,55 Cnc f,55 Cnc,2007,260.7,2.10,R_earth,45.8,312.0,Radial Velocity,18.9,
+OBS-0692,Kepler-442 c,Kepler-442,2016,114210,1.29,R_earth,2.21,229.4,Transit,14.1,Confirmed habitable zone candidate
+OBS-0693,TOI-700 e,TOI-700,2023,27.8098,0.95,R_earth,0.82,273.0,Transit,11.2,TESS detection
+OBS-0694,HD 209458 c,HD 209458,2001,3.4981,1.41,R_jupiter,215.3,1470.5,Radial Velocity,39.8,Hot Jupiter; well studied
+OBS-0695,WASP-12 c,WASP-12,2012,1.1205,1.88,R_jupiter,432.5,2590.0,Transit,48.3,Extreme irradiation
+OBS-0696,K2-18 c,K2-18,2017,8962,2.36,R_earth,5.62,363.0,Transit,17.4,High stellar activity noise
+OBS-0697,TRAPPIST-1 g,TRAPPIST-1,2017,12.3524,1.13,R_earth,1.32,199.0,Transit,10.8,
+OBS-0698,HD 189733 c,HD 189733,2008,2210,13.9,R_earth,349.1,1235.0,Radial Velocity,29.6,High stellar activity noise
+OBS-0699,LHS 1140 d,LHS 1140,2021,25012,1.76,R_earth,7.12,223.8,Transit,21.2,
+OBS-0700,Proxima Centauri d,Proxima Centauri,2022,5122,0.81,R_earth,0.26,360.0,Radial Velocity,8.5,
